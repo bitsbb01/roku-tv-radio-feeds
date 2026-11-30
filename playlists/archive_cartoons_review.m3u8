@@ -1,5 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="ia-cartoon-toonami-full.movie" tvg-logo="https://raw.githubusercontent.com/bitsbb01/roku-tv-radio-feeds/main/covers/ia-cartoons/toonami-full.movie.jpg" group-title="PREVIEW ONLY - title and rights unverified",REVIEW - Toonami Lockdown Block with Dragon Ball and Dragon Ball Z From 2001 w/ Commercials and Bumpers
+https://archive.org/download/toonami-full.movie/ToonamiFull.movie.ia.mp4
+#EXTINF:-1 tvg-id="ia-cartoon-suashinohoukagovhs" tvg-logo="https://raw.githubusercontent.com/bitsbb01/roku-tv-radio-feeds/main/covers/ia-cartoons/suashinohoukagovhs.jpg" group-title="PREVIEW ONLY - title and rights unverified",REVIEW - 裸足の放課後
+https://archive.org/download/suashinohoukagovhs/%E8%A3%B8%E8%B6%B3%E3%81%AE%E6%94%BE%E8%AA%B2%E5%BE%8C.mp4
 #EXTINF:-1 tvg-id="ia-cartoon-pokemon-chronicles-the-complete-collection-2002-04-english-dub" tvg-logo="https://raw.githubusercontent.com/bitsbb01/roku-tv-radio-feeds/main/covers/ia-cartoons/pokemon-chronicles-the-complete-collection-2002-04-english-dub.jpg" group-title="PREVIEW ONLY - title and rights unverified",REVIEW - Pokémon Chronicles: The Complete Collection (2002-04, English dub)
 https://archive.org/download/pokemon-chronicles-the-complete-collection-2002-04-english-dub/_ANIME~4.mp4
-#EXTINF:-1 tvg-id="ia-cartoon-thomas-the-tank-engine-friends-the-complete-series-4-1994-95" tvg-logo="https://raw.githubusercontent.com/bitsbb01/roku-tv-radio-feeds/main/covers/ia-cartoons/thomas-the-tank-engine-friends-the-complete-series-4-1994-95.jpg" group-title="PREVIEW ONLY - title and rights unverified",REVIEW - Thomas the Tank Engine & Friends - The Complete Series 4 (1994-95)
-https://archive.org/download/thomas-the-tank-engine-friends-the-complete-series-4-1994-95/9%20Home%20at%20Last.mp4

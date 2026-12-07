@@ -43,6 +43,8 @@ https://archive.org/download/CaseofSp1940/CaseofSp1940_512kb.mp4
 https://archive.org/download/VoyagetothePlanetofPrehistoricWomen/VoyagetothePlanetofPrehistoricWomen_512kb.mp4
 #EXTINF:-1 tvg-id="ia-TheLastBomb1945" tvg-logo="https://raw.githubusercontent.com/bitsbb01/roku-tv-radio-feeds/main/covers/ia-movies/TheLastBomb1945.jpg" group-title="Internet Archive - Public Domain label",The Last Bomb (1945)
 https://archive.org/download/TheLastBomb1945/TheLastBomb1945.mp4
+#EXTINF:-1 tvg-id="ia-DuckandC1951" tvg-logo="https://raw.githubusercontent.com/bitsbb01/roku-tv-radio-feeds/main/covers/ia-movies/DuckandC1951.jpg" group-title="Internet Archive - Public Domain label",Duck and Cover (1951)
+https://archive.org/download/DuckandC1951/DuckandC1951_512kb.mp4
 #EXTINF:-1 tvg-id="ia-SpotNews1937" tvg-logo="https://raw.githubusercontent.com/bitsbb01/roku-tv-radio-feeds/main/covers/ia-movies/SpotNews1937.jpg" group-title="Internet Archive - Public Domain label",Spot News (1937)
 https://archive.org/download/SpotNews1937/SpotNews1937_512kb.mp4
 #EXTINF:-1 tvg-id="ia-house_on_haunted_hill_ipod" tvg-logo="https://raw.githubusercontent.com/bitsbb01/roku-tv-radio-feeds/main/covers/ia-movies/house_on_haunted_hill_ipod.jpg" group-title="Internet Archive - Public Domain label",House on Haunted Hill (1959)
@@ -53,8 +55,6 @@ https://archive.org/download/JungleBook/Jungle_Book_512kb.mp4
 https://archive.org/download/reefer_madness1938/reefer_madness1938_512kb.mp4
 #EXTINF:-1 tvg-id="ia-GoodEati1951" tvg-logo="https://raw.githubusercontent.com/bitsbb01/roku-tv-radio-feeds/main/covers/ia-movies/GoodEati1951.jpg" group-title="Internet Archive - Public Domain label",Good Eating Habits (1951)
 https://archive.org/download/GoodEati1951/GoodEati1951_512kb.mp4
-#EXTINF:-1 tvg-id="ia-DuckandC1951" tvg-logo="https://raw.githubusercontent.com/bitsbb01/roku-tv-radio-feeds/main/covers/ia-movies/DuckandC1951.jpg" group-title="Internet Archive - Public Domain label",Duck and Cover (1951)
-https://archive.org/download/DuckandC1951/DuckandC1951_512kb.mp4
 #EXTINF:-1 tvg-id="ia-WartimeN1943" tvg-logo="https://raw.githubusercontent.com/bitsbb01/roku-tv-radio-feeds/main/covers/ia-movies/WartimeN1943.jpg" group-title="Internet Archive - Public Domain label",Wartime Nutrition (1943)
 https://archive.org/download/WartimeN1943/WartimeN1943_512kb.mp4
 #EXTINF:-1 tvg-id="ia-Achievem1955" tvg-logo="https://raw.githubusercontent.com/bitsbb01/roku-tv-radio-feeds/main/covers/ia-movies/Achievem1955.jpg" group-title="Internet Archive - Public Domain label",Achievement USA (1955)

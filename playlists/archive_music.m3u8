@@ -59,20 +59,20 @@ https://archive.org/download/machina2/The_Smashing_Pumpkins_White_Spyder_vbr.mp3
 https://archive.org/download/clubdelcountry/clubdelcountry2011-03-28part222-3.mp3
 #EXTINF:-1 tvg-id="ia-music-ca200_cjazz" tvg-logo="https://archive.org/services/img/ca200_cjazz" group-title="Internet Archive | Various | http://creativecommons.org/licenses/by-nc-nd/3.0/",Various - Clinical Jazz (ca200)
 https://archive.org/download/ca200_cjazz/915___Clinical_Jazz.mp3
-#EXTINF:-1 tvg-id="ia-music-AMandolinChristmasSamples" tvg-logo="https://archive.org/services/img/AMandolinChristmasSamples" group-title="Internet Archive | Will Taylor | http://creativecommons.org/licenses/by-nc-nd/4.0/",A Mandolin Christmas Samples
-https://archive.org/download/AMandolinChristmasSamples/WeWishYouAMerryChristmas.mp3
 #EXTINF:-1 tvg-id="ia-music-christmas_carol_collection_2018_1812_librivox" tvg-logo="https://archive.org/services/img/christmas_carol_collection_2018_1812_librivox" group-title="Internet Archive | Various | http://creativecommons.org/publicdomain/mark/1.0/",Christmas Carol Collection 2018
 https://archive.org/download/christmas_carol_collection_2018_1812_librivox/ccc18_zauldlangsyne_rd_64kb.mp3
+#EXTINF:-1 tvg-id="ia-music-AMandolinChristmasSamples" tvg-logo="https://archive.org/services/img/AMandolinChristmasSamples" group-title="Internet Archive | Will Taylor | http://creativecommons.org/licenses/by-nc-nd/4.0/",A Mandolin Christmas Samples
+https://archive.org/download/AMandolinChristmasSamples/WeWishYouAMerryChristmas.mp3
 #EXTINF:-1 tvg-id="ia-music-coffeebreak012_1704_librivox" tvg-logo="https://archive.org/services/img/coffeebreak012_1704_librivox" group-title="Internet Archive | Various | http://creativecommons.org/publicdomain/mark/1.0/",Coffee Break Collection 012 - The Performing Arts
 https://archive.org/download/coffeebreak012_1704_librivox/coffeebreak012_20_meltingpot_wayburn_64kb.mp3
 #EXTINF:-1 tvg-id="ia-music-DWK217" tvg-logo="https://archive.org/services/img/DWK217" group-title="Internet Archive | Boogie Belgique | http://creativecommons.org/licenses/by-nc-nd/3.0/",Nightwalker (Vol. 1) (LP)
 https://archive.org/download/DWK217/Boogie_Belgique_-_15_-_Morning_Mist.mp3
 #EXTINF:-1 tvg-id="ia-music-great_composers_1102_librivox" tvg-logo="https://archive.org/services/img/great_composers_1102_librivox" group-title="Internet Archive | Thomas Tapper | http://creativecommons.org/publicdomain/mark/1.0/",Stories of Great Composers for Children
 https://archive.org/download/great_composers_1102_librivox/greatcomposers_10_tapper_64kb.mp3
-#EXTINF:-1 tvg-id="ia-music-DWK301" tvg-logo="https://archive.org/services/img/DWK301" group-title="Internet Archive | Mounika | http://creativecommons.org/licenses/by-nc-nd/3.0/",Born To Be Beats (EP)
-https://archive.org/download/DWK301/Mounika_-_07_-_MyBabyLuv.mp3
 #EXTINF:-1 tvg-id="ia-music-MusopenCollectionAsFlac" tvg-logo="https://archive.org/services/img/MusopenCollectionAsFlac" group-title="Internet Archive | Unknown artist | http://creativecommons.org/publicdomain/mark/1.0/",Musopen Collection as FLAC
 https://archive.org/download/MusopenCollectionAsFlac/Tchaikovsky_SymphonyPathetique/PyotrIlyichTchaikovsky-SymphonyNo.6InBMinorOp.74pathtique-04-FinaleAdagioLamentoso.mp3
+#EXTINF:-1 tvg-id="ia-music-DWK301" tvg-logo="https://archive.org/services/img/DWK301" group-title="Internet Archive | Mounika | http://creativecommons.org/licenses/by-nc-nd/3.0/",Born To Be Beats (EP)
+https://archive.org/download/DWK301/Mounika_-_07_-_MyBabyLuv.mp3
 #EXTINF:-1 tvg-id="ia-music-TheStarSpangledBannerInstrumental" tvg-logo="https://archive.org/services/img/TheStarSpangledBannerInstrumental" group-title="Internet Archive | U.S. Army Bands | http://creativecommons.org/licenses/publicdomain/",The Star Spangled Banner Instrumental
 https://archive.org/download/TheStarSpangledBannerInstrumental/the_star_spangled_banner_64kb.mp3
 #EXTINF:-1 tvg-id="ia-music-djtakimusiclifepodcast" tvg-logo="https://archive.org/services/img/djtakimusiclifepodcast" group-title="Internet Archive | DJ Taki | http://creativecommons.org/licenses/by/3.0/",DJ Taki Music Life Podcast
@@ -143,12 +143,12 @@ https://archive.org/download/JennyVnner/JennyVannerSpecial-Zhala.mp3
 https://archive.org/download/Complete_Chopin_Nocturnes/Chopin_Nocturne_No.21_in_E_Op.62_2_SDRodrian_ALT.mp3
 #EXTINF:-1 tvg-id="ia-music-freemusiccharts.songs2012" tvg-logo="https://archive.org/services/img/freemusiccharts.songs2012" group-title="Internet Archive | Unknown artist | http://creativecommons.org/licenses/by-nc-sa/3.0/de/",Free Music Charts Archive 2012
 https://archive.org/download/freemusiccharts.songs2012/2012-01-valentineTheTrueBelievers-iFellForYou.mp3
+#EXTINF:-1 tvg-id="ia-music-Rain_without_clouds" tvg-logo="https://archive.org/services/img/Rain_without_clouds" group-title="Internet Archive | Bhagwan Rajneesh | https://creativecommons.org/publicdomain/mark/1.0/",Bhagwan Rajneesh HINDI AUDIOS COLLECTION A TO D Amr Files
+https://archive.org/download/Rain_without_clouds/01%20OSHO%20HINDI%20AUDIOS%20A-D%20amr%20files/DIYA%20TALE%20ANDHERA%2019%20ZEN-SUFI%20BODHKATHA%20PUNE%20OCT%201974%20amr/11%20TO%2020/ODYTLA20Diye%20Tale%20Andhera%2020.mp3
 #EXTINF:-1 tvg-id="ia-music-amiri_201708" tvg-logo="https://archive.org/services/img/amiri_201708" group-title="Internet Archive | Unknown artist | http://creativecommons.org/licenses/by-nc-nd/3.0/",Amiri Baraka
 https://archive.org/download/amiri_201708/amiri.mp3
 #EXTINF:-1 tvg-id="ia-music-RadioWolneMedia_534" tvg-logo="https://archive.org/services/img/RadioWolneMedia_534" group-title="Internet Archive | Unknown artist | http://creativecommons.org/licenses/by-nc-nd/3.0/",Radio Wolne Media
 https://archive.org/download/RadioWolneMedia_534/e.z.Y_-_For_My_Sons_-_Part_5.mp3
-#EXTINF:-1 tvg-id="ia-music-Rain_without_clouds" tvg-logo="https://archive.org/services/img/Rain_without_clouds" group-title="Internet Archive | Bhagwan Rajneesh | https://creativecommons.org/publicdomain/mark/1.0/",Bhagwan Rajneesh HINDI AUDIOS COLLECTION A TO D Amr Files
-https://archive.org/download/Rain_without_clouds/01%20OSHO%20HINDI%20AUDIOS%20A-D%20amr%20files/DIYA%20TALE%20ANDHERA%2019%20ZEN-SUFI%20BODHKATHA%20PUNE%20OCT%201974%20amr/11%20TO%2020/ODYTLA20Diye%20Tale%20Andhera%2020.mp3
 #EXTINF:-1 tvg-id="ia-music-csr041" tvg-logo="https://archive.org/services/img/csr041" group-title="Internet Archive | Fortyone | http://creativecommons.org/licenses/by-nc/2.0/",Fortyone - Music That's Better Than It Sounds [csr041]
 https://archive.org/download/csr041/csr041_fortyone_34_cheers.mp3
 #EXTINF:-1 tvg-id="ia-music-the_best_church_hymns_1711_librivox" tvg-logo="https://archive.org/services/img/the_best_church_hymns_1711_librivox" group-title="Internet Archive | Louis Fitzgerald Benson | http://creativecommons.org/publicdomain/mark/1.0/",The Best Church Hymns
@@ -161,10 +161,10 @@ https://archive.org/download/GoogleMusic/wolves.mp3
 https://archive.org/download/lbn016Plusplus-gameOver/08Plusplus-TinyHands.mp3
 #EXTINF:-1 tvg-id="ia-music-kzz001" tvg-logo="https://archive.org/services/img/kzz001" group-title="Internet Archive | Various Artists (Kazoomzoom) | http://creativecommons.org/licenses/by-nc-sa/3.0/us/",Silly Songs
 https://archive.org/download/kzz001/14_-_mister_jan_-_row_row_row_your_boat_kzz01_vbr.mp3
-#EXTINF:-1 tvg-id="ia-music-lenaorsaalittlechristmasmusic" tvg-logo="https://archive.org/services/img/lenaorsaalittlechristmasmusic" group-title="Internet Archive | Unknown artist | https://creativecommons.org/licenses/by/4.0/",Lena Orsa A Little Christmas Music
-https://archive.org/download/lenaorsaalittlechristmasmusic/LenaOrsa_ALittleChristmasMusic.mp3
 #EXTINF:-1 tvg-id="ia-music-mz001_Mademoi_Selle" tvg-logo="https://archive.org/services/img/mz001_Mademoi_Selle" group-title="Internet Archive | Mademoi Selle | http://creativecommons.org/licenses/by-nc-sa/3.0/",[MZ001] Mademoi Selle: Bipolar Disorder
 https://archive.org/download/mz001_Mademoi_Selle/05_Manic_Depressive.mp3
+#EXTINF:-1 tvg-id="ia-music-lenaorsaalittlechristmasmusic" tvg-logo="https://archive.org/services/img/lenaorsaalittlechristmasmusic" group-title="Internet Archive | Unknown artist | https://creativecommons.org/licenses/by/4.0/",Lena Orsa A Little Christmas Music
+https://archive.org/download/lenaorsaalittlechristmasmusic/LenaOrsa_ALittleChristmasMusic.mp3
 #EXTINF:-1 tvg-id="ia-music-music_talks_children_1507_librivox" tvg-logo="https://archive.org/services/img/music_talks_children_1507_librivox" group-title="Internet Archive | Thomas Tapper | http://creativecommons.org/publicdomain/mark/1.0/",Music Talks With Children
 https://archive.org/download/music_talks_children_1507_librivox/musictalkswithchildren_25_tapper_64kb.mp3
 #EXTINF:-1 tvg-id="ia-music-VeniCreatorSpiritus" tvg-logo="https://archive.org/services/img/VeniCreatorSpiritus" group-title="Internet Archive | Unknown artist | http://creativecommons.org/licenses/by-nc-nd/3.0/",Veni Creator Spiritus - Gregorian Chant
@@ -185,20 +185,20 @@ https://archive.org/download/CetteAnneWe3likM3awwline/ya%20rabi%20ya%20l3ali%203
 https://archive.org/download/ca300_ca/515_gunjyo__end.mp3
 #EXTINF:-1 tvg-id="ia-music-christmas_carols_2010_librivox" tvg-logo="https://archive.org/services/img/christmas_carols_2010_librivox" group-title="Internet Archive | Various | http://creativecommons.org/publicdomain/mark/1.0/",Christmas Carol Collection 2010
 https://archive.org/download/christmas_carols_2010_librivox/whatchild_dix_mfslaw_64kb.mp3
-#EXTINF:-1 tvg-id="ia-music-testing12345678" tvg-logo="https://archive.org/services/img/testing12345678" group-title="Internet Archive | Corona Smith | http://creativecommons.org/licenses/by-nc-nd/2.5/",The Zoo and Logical Times, second issue, an audio magazine.
-https://archive.org/download/testing12345678/55_IsntitGrandBoys_vbr.mp3
 #EXTINF:-1 tvg-id="ia-music-DWK119" tvg-logo="https://archive.org/services/img/DWK119" group-title="Internet Archive | Jenova 7 | http://creativecommons.org/licenses/by-nc-nd/3.0/",Dusted Jazz Volume Two (LP)
 https://archive.org/download/DWK119/Jenova_7_-_21_-_One_For_The_Road.mp3
+#EXTINF:-1 tvg-id="ia-music-testing12345678" tvg-logo="https://archive.org/services/img/testing12345678" group-title="Internet Archive | Corona Smith | http://creativecommons.org/licenses/by-nc-nd/2.5/",The Zoo and Logical Times, second issue, an audio magazine.
+https://archive.org/download/testing12345678/55_IsntitGrandBoys_vbr.mp3
 #EXTINF:-1 tvg-id="ia-music-WM076" tvg-logo="https://archive.org/services/img/WM076" group-title="Internet Archive | Various Artists | http://creativecommons.org/licenses/by-nc-sa/3.0/",Various Artists - Wakka Chikka Wakka Chikka: Porn Music For The Masses Volume 2 [WM076]
 https://archive.org/download/WM076/WM076-21-BillysFirstDayOnTheJobFINAL.mp3
 #EXTINF:-1 tvg-id="ia-music-MaherZainSoSoonOfficialMusicVideo_201905" tvg-logo="https://archive.org/services/img/MaherZainSoSoonOfficialMusicVideo_201905" group-title="Internet Archive | DOZENET | https://creativecommons.org/licenses/by-nc-nd/4.0/",Maher Zain So Soon Official Music Video
 https://archive.org/download/MaherZainSoSoonOfficialMusicVideo_201905/%D9%86%D8%A7%D8%B3%20%D8%AA%D8%B4%D8%A8%D9%87%D9%84%D9%86%D8%A7%20%D9%85%D8%A7%D9%87%D8%B1%20%D8%B2%D9%8A%D9%86%20%D8%AC%D8%AF%D9%8A%D8%AF.mp3
 #EXTINF:-1 tvg-id="ia-music-wolfgangamadeusmozart_1507_librivox" tvg-logo="https://archive.org/services/img/wolfgangamadeusmozart_1507_librivox" group-title="Internet Archive | Herbert Francis Peyser | http://creativecommons.org/publicdomain/mark/1.0/",Wolfgang Amadeus Mozart
 https://archive.org/download/wolfgangamadeusmozart_1507_librivox/wolfgangamadeusmozart_05_peyser_64kb.mp3
-#EXTINF:-1 tvg-id="ia-music-snf075_2006_librivox" tvg-logo="https://archive.org/services/img/snf075_2006_librivox" group-title="Internet Archive | Various | http://creativecommons.org/publicdomain/mark/1.0/",Short Nonfiction Collection, Vol. 075
-https://archive.org/download/snf075_2006_librivox/snf075_watermusic_huxley_dwd_64kb.mp3
 #EXTINF:-1 tvg-id="ia-music-musopen-chopin" tvg-logo="https://archive.org/services/img/musopen-chopin" group-title="Internet Archive | Aaron Dunn | http://creativecommons.org/publicdomain/zero/1.0/",Musopen - The Complete Chopin Collection
 https://archive.org/download/musopen-chopin/Wiosna.mp3
+#EXTINF:-1 tvg-id="ia-music-snf075_2006_librivox" tvg-logo="https://archive.org/services/img/snf075_2006_librivox" group-title="Internet Archive | Various | http://creativecommons.org/publicdomain/mark/1.0/",Short Nonfiction Collection, Vol. 075
+https://archive.org/download/snf075_2006_librivox/snf075_watermusic_huxley_dwd_64kb.mp3
 #EXTINF:-1 tvg-id="ia-music-OTRR_BCRC_Singles" tvg-logo="https://archive.org/services/img/OTRR_BCRC_Singles" group-title="Internet Archive | Old Time Radio Researchers Group | http://creativecommons.org/licenses/by-nc-nd/3.0/us/",The Bing Crosby-Rosemary Clooney Show - Single Episodes
 https://archive.org/download/OTRR_BCRC_Singles/BcrcShow62-09-24671FirstSong-Avalon.mp3
 #EXTINF:-1 tvg-id="ia-music-SSepisode15_201803" tvg-logo="https://archive.org/services/img/SSepisode15_201803" group-title="Internet Archive | Slut Sounds | http://creativecommons.org/licenses/by-nc-nd/3.0/",Bobbing for Apples

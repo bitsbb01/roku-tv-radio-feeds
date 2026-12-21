@@ -795,6 +795,22 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "isforAto1953",
+      "title": "A is for Atom",
+      "year": "1953",
+      "creator": "Sutherland (John) Productions",
+      "license_url": "http://creativecommons.org/licenses/publicdomain/",
+      "description": "Animated classic presenting what an atom is, how energy is released from certain kinds of atoms, the peacetime uses of atomic energy and the byproducts of nuclear fission.",
+      "subjects": [
+        "Atomic-nuclear: Energy",
+        "Physics",
+        "Animation"
+      ],
+      "item_url": "https://archive.org/details/isforAto1953",
+      "thumbnail_url": "https://archive.org/services/img/isforAto1953",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "insect_to_injury",
       "title": "Insect to Injury",
       "year": "1956",
@@ -2036,21 +2052,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "HowaWatc1949",
-      "title": "How a Watch Works",
-      "year": "1949",
-      "creator": "Handy (Jam) Organization",
-      "license_url": "http://creativecommons.org/licenses/publicdomain/",
-      "description": "A simple demonstration of the basic design and operation of a watch, including stop-motion animation showing a watch being assembled from many parts.",
-      "subjects": [
-        "Animation: Stop-motion",
-        "Timekeeping"
-      ],
-      "item_url": "https://archive.org/details/HowaWatc1949",
-      "thumbnail_url": "https://archive.org/services/img/HowaWatc1949",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "disneyanimatedshorts",
       "title": "Disney Animated Shorts 253 Episodes",
       "year": "",
@@ -2069,6 +2070,21 @@
       ],
       "item_url": "https://archive.org/details/disneyanimatedshorts",
       "thumbnail_url": "https://archive.org/services/img/disneyanimatedshorts",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "HowaWatc1949",
+      "title": "How a Watch Works",
+      "year": "1949",
+      "creator": "Handy (Jam) Organization",
+      "license_url": "http://creativecommons.org/licenses/publicdomain/",
+      "description": "A simple demonstration of the basic design and operation of a watch, including stop-motion animation showing a watch being assembled from many parts.",
+      "subjects": [
+        "Animation: Stop-motion",
+        "Timekeeping"
+      ],
+      "item_url": "https://archive.org/details/HowaWatc1949",
+      "thumbnail_url": "https://archive.org/services/img/HowaWatc1949",
       "review_status": "needs-review"
     },
     {
@@ -2248,6 +2264,26 @@
       ],
       "item_url": "https://archive.org/details/Felix_BoldKingCole",
       "thumbnail_url": "https://archive.org/services/img/Felix_BoldKingCole",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "getvid_20220521",
+      "title": "Hoodwinked (2005)",
+      "year": "",
+      "creator": "",
+      "license_url": "",
+      "description": "Hoodwinked Crime and Fairy Tales The First of Beginning Movie",
+      "subjects": [
+        "The Weinstein Company",
+        "Kanbar Entertainment",
+        "Kanbar Animation",
+        "BAC Films",
+        "2005",
+        "Movie",
+        "Fairy Tales"
+      ],
+      "item_url": "https://archive.org/details/getvid_20220521",
+      "thumbnail_url": "https://archive.org/services/img/getvid_20220521",
       "review_status": "needs-review"
     },
     {
@@ -2509,6 +2545,18 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "destruction_inc",
+      "title": "Destruction Inc.",
+      "year": "1942",
+      "creator": "",
+      "license_url": "http://creativecommons.org/licenses/publicdomain/",
+      "description": "You can find more information regarding this film on its IMDb page .",
+      "subjects": "Animation",
+      "item_url": "https://archive.org/details/destruction_inc",
+      "thumbnail_url": "https://archive.org/services/img/destruction_inc",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "NoahsArk_793",
       "title": "Noah's Ark",
       "year": "",
@@ -2556,18 +2604,6 @@
       ],
       "item_url": "https://archive.org/details/bb_big_boss",
       "thumbnail_url": "https://archive.org/services/img/bb_big_boss",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "destruction_inc",
-      "title": "Destruction Inc.",
-      "year": "1942",
-      "creator": "",
-      "license_url": "http://creativecommons.org/licenses/publicdomain/",
-      "description": "You can find more information regarding this film on its IMDb page .",
-      "subjects": "Animation",
-      "item_url": "https://archive.org/details/destruction_inc",
-      "thumbnail_url": "https://archive.org/services/img/destruction_inc",
       "review_status": "needs-review"
     },
     {
@@ -3670,6 +3706,40 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "disney-channel-1996-vhs",
+      "title": "Disney Channel 1996 (VHS)",
+      "year": "1996",
+      "creator": "Disney",
+      "license_url": "",
+      "description": "Disney Channel (1996) (VHS). this is purely for preservational, educational, research, criticism, entertainment, and commentative purposes. vhs tapes degrade and mold over time, risking the loss of the footage forever. The Hunchback of Notre Dame Bear in the Big Blue House PB&J Otter copyright Walt Disney Pictures all rights reserved ' [T]he fair use of a copyrighted work is not an infringement of copyright. Fair use gives users the right to use copyrighted material without permission under cert",
+      "subjects": [
+        "animation",
+        "animated",
+        "vhs",
+        "retro",
+        "disney",
+        "90s",
+        "the hunchback of notre dame",
+        "bear in the big blue house",
+        "PB&J Otter"
+      ],
+      "item_url": "https://archive.org/details/disney-channel-1996-vhs",
+      "thumbnail_url": "https://archive.org/services/img/disney-channel-1996-vhs",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "dragon-ball-085-toonami-p-c-milk-destroyer",
+      "title": "Dragon Ball Shared Toonami Finds",
+      "year": "2001",
+      "creator": "Akira Toriyama",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "description": "toonami broadcasts of dragonball gathered together for everyone",
+      "subjects": "dragonball toonami cartoon",
+      "item_url": "https://archive.org/details/dragon-ball-085-toonami-p-c-milk-destroyer",
+      "thumbnail_url": "https://archive.org/services/img/dragon-ball-085-toonami-p-c-milk-destroyer",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "MovieTra1950_2",
       "title": "Movie Trailers: 'Doomsday' Horror Animation",
       "year": "1950",
@@ -3883,6 +3953,24 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "fosters.-home.-for.-imaginary.-friends.-s-05-e-05.1080p.-webrip.x-265-hi-qve",
+      "title": "Fosters Home For. Imaginary Friends Full Series",
+      "year": "",
+      "creator": "",
+      "license_url": "",
+      "description": "Foster's Home for Imaginary Friends is an American animated television series created by Craig McCracken for Cartoon Network . It was produced by Cartoon Network Studios as the network's first show animated primarily with Adobe Flash",
+      "subjects": [
+        "lauren faust",
+        "craig mcraken",
+        "cartoon network",
+        "2004",
+        "2009"
+      ],
+      "item_url": "https://archive.org/details/fosters.-home.-for.-imaginary.-friends.-s-05-e-05.1080p.-webrip.x-265-hi-qve",
+      "thumbnail_url": "https://archive.org/services/img/fosters.-home.-for.-imaginary.-friends.-s-05-e-05.1080p.-webrip.x-265-hi-qve",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "showdown",
       "title": "Showdown",
       "year": "1942",
@@ -3910,24 +3998,6 @@
       ],
       "item_url": "https://archive.org/details/mummy_strikes",
       "thumbnail_url": "https://archive.org/services/img/mummy_strikes",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "fosters.-home.-for.-imaginary.-friends.-s-05-e-05.1080p.-webrip.x-265-hi-qve",
-      "title": "Fosters Home For. Imaginary Friends Full Series",
-      "year": "",
-      "creator": "",
-      "license_url": "",
-      "description": "Foster's Home for Imaginary Friends is an American animated television series created by Craig McCracken for Cartoon Network . It was produced by Cartoon Network Studios as the network's first show animated primarily with Adobe Flash",
-      "subjects": [
-        "lauren faust",
-        "craig mcraken",
-        "cartoon network",
-        "2004",
-        "2009"
-      ],
-      "item_url": "https://archive.org/details/fosters.-home.-for.-imaginary.-friends.-s-05-e-05.1080p.-webrip.x-265-hi-qve",
-      "thumbnail_url": "https://archive.org/services/img/fosters.-home.-for.-imaginary.-friends.-s-05-e-05.1080p.-webrip.x-265-hi-qve",
       "review_status": "needs-review"
     },
     {
@@ -4652,6 +4722,21 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "customers_wanted",
+      "title": "Customers Wanted",
+      "year": "1939",
+      "creator": "",
+      "license_url": "http://creativecommons.org/licenses/publicdomain/",
+      "description": "You can find more information regarding this film on its IMDb page .",
+      "subjects": [
+        "animation",
+        "popeye"
+      ],
+      "item_url": "https://archive.org/details/customers_wanted",
+      "thumbnail_url": "https://archive.org/services/img/customers_wanted",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "iron-man-1994-complete-series",
       "title": "Iron Man: The Animated Series (1994-1996)",
       "year": "1994",
@@ -4781,21 +4866,6 @@
       "subjects": "stop motion, animation, Wladyslaw, Starevich, Starevitch, Starewich, Starewitch, short film, Fétiche, Mascotte, Devil's Ball",
       "item_url": "https://archive.org/details/The_Mascot_Complete",
       "thumbnail_url": "https://archive.org/services/img/The_Mascot_Complete",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "customers_wanted",
-      "title": "Customers Wanted",
-      "year": "1939",
-      "creator": "",
-      "license_url": "http://creativecommons.org/licenses/publicdomain/",
-      "description": "You can find more information regarding this film on its IMDb page .",
-      "subjects": [
-        "animation",
-        "popeye"
-      ],
-      "item_url": "https://archive.org/details/customers_wanted",
-      "thumbnail_url": "https://archive.org/services/img/customers_wanted",
       "review_status": "needs-review"
     },
     {
@@ -4957,6 +5027,31 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "vts-01-1_20200929_2234",
+      "title": "ABC Saturday Morning Cartoons 12/20/86 WOC",
+      "year": "1986",
+      "creator": "",
+      "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "description": "VHS transfer. ABC Saturday Morning Cartoons 12/20/86 WOC Pound Puppies - 'How to Found a Pound' Bugs Bunny And Tweety Show - 'Bug's Bunny's Christmas Carol', 'Gift Wrapped', 'Portrait of the Artist as a Young Bunny'",
+      "subjects": [
+        "abc",
+        "vhs",
+        "woc",
+        "saturday",
+        "morning",
+        "cartoon",
+        "1980s",
+        "1986",
+        "commercials. ads",
+        "pound puppies",
+        "bugs bunny",
+        "looney tunes"
+      ],
+      "item_url": "https://archive.org/details/vts-01-1_20200929_2234",
+      "thumbnail_url": "https://archive.org/services/img/vts-01-1_20200929_2234",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "FlatHeads",
       "title": "Flat Heads",
       "year": "",
@@ -5000,6 +5095,21 @@
       ],
       "item_url": "https://archive.org/details/ed-edd-n-eddy-full-series-1999-2009",
       "thumbnail_url": "https://archive.org/services/img/ed-edd-n-eddy-full-series-1999-2009",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "dragon-tales-full-series",
+      "title": "Dragon Tales - Full Series",
+      "year": "",
+      "creator": "Ron Rodecker/Jim Coane",
+      "license_url": "",
+      "description": "Siblings Emmy and Max discover a magical place called Dragon Land where they meet dragons Ord, Cassie, Zak, Wheezie and the wise and sagelike Quetzal. The kids and dragons face challenges together. Each episode features Dragon Tunes, perfect for kids at home to sing along.",
+      "subjects": [
+        "cartoon",
+        "PBS Kids"
+      ],
+      "item_url": "https://archive.org/details/dragon-tales-full-series",
+      "thumbnail_url": "https://archive.org/services/img/dragon-tales-full-series",
       "review_status": "needs-review"
     },
     {
@@ -5207,21 +5317,6 @@
       ],
       "item_url": "https://archive.org/details/little_lulu_bargain_counter_attack",
       "thumbnail_url": "https://archive.org/services/img/little_lulu_bargain_counter_attack",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "dragon-tales-full-series",
-      "title": "Dragon Tales - Full Series",
-      "year": "",
-      "creator": "Ron Rodecker/Jim Coane",
-      "license_url": "",
-      "description": "Siblings Emmy and Max discover a magical place called Dragon Land where they meet dragons Ord, Cassie, Zak, Wheezie and the wise and sagelike Quetzal. The kids and dragons face challenges together. Each episode features Dragon Tunes, perfect for kids at home to sing along.",
-      "subjects": [
-        "cartoon",
-        "PBS Kids"
-      ],
-      "item_url": "https://archive.org/details/dragon-tales-full-series",
-      "thumbnail_url": "https://archive.org/services/img/dragon-tales-full-series",
       "review_status": "needs-review"
     },
     {
@@ -5871,24 +5966,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "walt-disney-theatrical-cartoon-collection-1928-1969-plus-extras_",
-      "title": "Walt Disney Theatrical Cartoon Collection 1928 - 1969 (Plus Extras)",
-      "year": "1928",
-      "creator": "Walt Disney Productions",
-      "license_url": "",
-      "description": "The following collection is pretty much a near complete filmography of Walt Disney animation studio cartoons from 1928 to 1969. But not just that there are a few extra shorts taken from different sources Post 1969 like Tim Burton Vincent, and once upon a studio to name a few. All the cartoons were collected from different Internet archive sources, YouTube, Vimeo, Dailymotion and cartoon sites since this collection is mostly a personal set, there are a few odds and ends that were thrown in like p",
-      "subjects": [
-        "Disney",
-        "Mickey",
-        "Donald",
-        "Goofy",
-        "SillySymphonies"
-      ],
-      "item_url": "https://archive.org/details/walt-disney-theatrical-cartoon-collection-1928-1969-plus-extras_",
-      "thumbnail_url": "https://archive.org/services/img/walt-disney-theatrical-cartoon-collection-1928-1969-plus-extras_",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "snafu_booby_traps",
       "title": "Private SNAFU - Booby Traps",
       "year": "1943",
@@ -5932,6 +6009,24 @@
       "subjects": "Foamy The Squirrel, iLL WiLL PrEss, Neurotically Yours, Germaine, Goth CHick, Pilz-E, Cult Cartoon, Gothic, Funny, Rants",
       "item_url": "https://archive.org/details/Bra_Bashing_",
       "thumbnail_url": "https://archive.org/services/img/Bra_Bashing_",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "walt-disney-theatrical-cartoon-collection-1928-1969-plus-extras_",
+      "title": "Walt Disney Theatrical Cartoon Collection 1928 - 1969 (Plus Extras)",
+      "year": "1928",
+      "creator": "Walt Disney Productions",
+      "license_url": "",
+      "description": "The following collection is pretty much a near complete filmography of Walt Disney animation studio cartoons from 1928 to 1969. But not just that there are a few extra shorts taken from different sources Post 1969 like Tim Burton Vincent, and once upon a studio to name a few. All the cartoons were collected from different Internet archive sources, YouTube, Vimeo, Dailymotion and cartoon sites since this collection is mostly a personal set, there are a few odds and ends that were thrown in like p",
+      "subjects": [
+        "Disney",
+        "Mickey",
+        "Donald",
+        "Goofy",
+        "SillySymphonies"
+      ],
+      "item_url": "https://archive.org/details/walt-disney-theatrical-cartoon-collection-1928-1969-plus-extras_",
+      "thumbnail_url": "https://archive.org/services/img/walt-disney-theatrical-cartoon-collection-1928-1969-plus-extras_",
       "review_status": "needs-review"
     },
     {
@@ -6177,24 +6272,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "thebeatlescartoon_201910",
-      "title": "All The Beatles Cartoon",
-      "year": "1965",
-      "creator": "Al Brodax",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
-      "description": "Season 1-3",
-      "subjects": [
-        "The Beatles",
-        "The Beatles cartoon",
-        "the beatles",
-        "beatles",
-        "60's cartoon"
-      ],
-      "item_url": "https://archive.org/details/thebeatlescartoon_201910",
-      "thumbnail_url": "https://archive.org/services/img/thebeatlescartoon_201910",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "ep8_20200923",
       "title": "ep8",
       "year": "2016",
@@ -6306,6 +6383,24 @@
       ],
       "item_url": "https://archive.org/details/ep8_20200923",
       "thumbnail_url": "https://archive.org/services/img/ep8_20200923",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "thebeatlescartoon_201910",
+      "title": "All The Beatles Cartoon",
+      "year": "1965",
+      "creator": "Al Brodax",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "Season 1-3",
+      "subjects": [
+        "The Beatles",
+        "The Beatles cartoon",
+        "the beatles",
+        "beatles",
+        "60's cartoon"
+      ],
+      "item_url": "https://archive.org/details/thebeatlescartoon_201910",
+      "thumbnail_url": "https://archive.org/services/img/thebeatlescartoon_201910",
       "review_status": "needs-review"
     },
     {
@@ -6577,6 +6672,24 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "flim13-dump-dec2022",
+      "title": "Flim-13 Dump DEC 2022",
+      "year": "",
+      "creator": "flim13",
+      "license_url": "",
+      "description": "Dump of the MMD animations done by Flim-13 up to December 2022, includes both the original files (mp4 folder) and my own encoded H265 archival folder for those wanting a less bloated archive. if you wish to contact me you can drop by my server: https://discord.nexus34.xyz",
+      "subjects": [
+        "animation",
+        "mmd",
+        "hentai",
+        "anime",
+        "3d"
+      ],
+      "item_url": "https://archive.org/details/flim13-dump-dec2022",
+      "thumbnail_url": "https://archive.org/services/img/flim13-dump-dec2022",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "CyberchaseS6S11",
       "title": "Cyberchase (Seasons 6-11) (Title Entertainment/PIP Animation Services Era)",
       "year": "2007",
@@ -6702,24 +6815,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "flim13-dump-dec2022",
-      "title": "Flim-13 Dump DEC 2022",
-      "year": "",
-      "creator": "flim13",
-      "license_url": "",
-      "description": "Dump of the MMD animations done by Flim-13 up to December 2022, includes both the original files (mp4 folder) and my own encoded H265 archival folder for those wanting a less bloated archive. if you wish to contact me you can drop by my server: https://discord.nexus34.xyz",
-      "subjects": [
-        "animation",
-        "mmd",
-        "hentai",
-        "anime",
-        "3d"
-      ],
-      "item_url": "https://archive.org/details/flim13-dump-dec2022",
-      "thumbnail_url": "https://archive.org/services/img/flim13-dump-dec2022",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "bb_morning_noon_and_night",
       "title": "Betty Boop: Morning, Noon And Night",
       "year": "1933",
@@ -6760,6 +6855,26 @@
       ],
       "item_url": "https://archive.org/details/boondockspilot",
       "thumbnail_url": "https://archive.org/services/img/boondockspilot",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "scooby-doo-the-witchs-ghost-1",
+      "title": "Scooby Doo! and the Witch's Ghost (1999)",
+      "year": "1999",
+      "creator": "Warner Home Video",
+      "license_url": "",
+      "description": "Scooby Doo! and the Witch's Ghost Summary: When Mystery Inc. meets up with writer Ben Ravencroft, he invites them to New England for his hometown's Autumn Harvest Festival. Things take a supernatural detour when they realize the place is haunted by the ghost of Ben's ancestor, Sarah!",
+      "subjects": [
+        "Scooby Doo",
+        "Scooby Doo and the Witch's Ghost",
+        "Scooby Doo & The Witch's Ghost",
+        "Scooby Doo! and the Witch's Ghost",
+        "Animation",
+        "1999",
+        "1990s"
+      ],
+      "item_url": "https://archive.org/details/scooby-doo-the-witchs-ghost-1",
+      "thumbnail_url": "https://archive.org/services/img/scooby-doo-the-witchs-ghost-1",
       "review_status": "needs-review"
     },
     {
@@ -6824,26 +6939,6 @@
       ],
       "item_url": "https://archive.org/details/Coraje-1",
       "thumbnail_url": "https://archive.org/services/img/Coraje-1",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "scooby-doo-the-witchs-ghost-1",
-      "title": "Scooby Doo! and the Witch's Ghost (1999)",
-      "year": "1999",
-      "creator": "Warner Home Video",
-      "license_url": "",
-      "description": "Scooby Doo! and the Witch's Ghost Summary: When Mystery Inc. meets up with writer Ben Ravencroft, he invites them to New England for his hometown's Autumn Harvest Festival. Things take a supernatural detour when they realize the place is haunted by the ghost of Ben's ancestor, Sarah!",
-      "subjects": [
-        "Scooby Doo",
-        "Scooby Doo and the Witch's Ghost",
-        "Scooby Doo & The Witch's Ghost",
-        "Scooby Doo! and the Witch's Ghost",
-        "Animation",
-        "1999",
-        "1990s"
-      ],
-      "item_url": "https://archive.org/details/scooby-doo-the-witchs-ghost-1",
-      "thumbnail_url": "https://archive.org/services/img/scooby-doo-the-witchs-ghost-1",
       "review_status": "needs-review"
     },
     {
@@ -7129,6 +7224,46 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "getter-robo-G-Getta-robot-ita-tv-anime",
+      "title": "Getter Robo G (1975) Italian Dubbing – Getta Robot (1980) / Collection [Toei Animation]",
+      "year": "1980",
+      "creator": "Ken Ishikawa",
+      "license_url": "",
+      "description": "Getter Robo G (1975) Italian Dubbing – Getta Robot (1980) / Collection [Toei Animation] The direct sequel to Getter Robo (1974), Getter Robo G ( ゲッターロボ G) was released in 1975, produced in collaboration between Toei Animation and Dynamic Planning. This series arrived in Italy in the 1980s, with dubbing, local adaptations, and trends of the time. Interestingly, here it was adapted to a title closer to the Japanese, “Getta Robot” (also written as “Getter Robot” in some media). At the time of its b",
+      "subjects": [
+        "Ken Ishikawa",
+        "Go Nagai",
+        "Dynamic Planning",
+        "Toei Animation",
+        "70s",
+        "retro",
+        "anime",
+        "retro anime",
+        "TV",
+        "Mechas",
+        "robot",
+        "demons",
+        "oni",
+        "Empire Hyakki",
+        "Getter Rays",
+        "fuji tv",
+        "action",
+        "mecha",
+        "永井豪",
+        "石川賢",
+        "serie",
+        "tv serie",
+        "ゲッターロボG",
+        "ゲッターロボ",
+        "ita",
+        "dub",
+        "italy"
+      ],
+      "item_url": "https://archive.org/details/getter-robo-G-Getta-robot-ita-tv-anime",
+      "thumbnail_url": "https://archive.org/services/img/getter-robo-G-Getta-robot-ita-tv-anime",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "bb_she_wronged_him_right",
       "title": "Betty Boop: She Wronged Him Right",
       "year": "1934",
@@ -7380,46 +7515,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "getter-robo-G-Getta-robot-ita-tv-anime",
-      "title": "Getter Robo G (1975) Italian Dubbing – Getta Robot (1980) / Collection [Toei Animation]",
-      "year": "1980",
-      "creator": "Ken Ishikawa",
-      "license_url": "",
-      "description": "Getter Robo G (1975) Italian Dubbing – Getta Robot (1980) / Collection [Toei Animation] The direct sequel to Getter Robo (1974), Getter Robo G ( ゲッターロボ G) was released in 1975, produced in collaboration between Toei Animation and Dynamic Planning. This series arrived in Italy in the 1980s, with dubbing, local adaptations, and trends of the time. Interestingly, here it was adapted to a title closer to the Japanese, “Getta Robot” (also written as “Getter Robot” in some media). At the time of its b",
-      "subjects": [
-        "Ken Ishikawa",
-        "Go Nagai",
-        "Dynamic Planning",
-        "Toei Animation",
-        "70s",
-        "retro",
-        "anime",
-        "retro anime",
-        "TV",
-        "Mechas",
-        "robot",
-        "demons",
-        "oni",
-        "Empire Hyakki",
-        "Getter Rays",
-        "fuji tv",
-        "action",
-        "mecha",
-        "永井豪",
-        "石川賢",
-        "serie",
-        "tv serie",
-        "ゲッターロボG",
-        "ゲッターロボ",
-        "ita",
-        "dub",
-        "italy"
-      ],
-      "item_url": "https://archive.org/details/getter-robo-G-Getta-robot-ita-tv-anime",
-      "thumbnail_url": "https://archive.org/services/img/getter-robo-G-Getta-robot-ita-tv-anime",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "ShockerInternetDriveIn-Week2",
       "title": "Shocker Internet Drive In - Week 2",
       "year": "",
@@ -7485,6 +7580,36 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "violence-jack-all-ovas",
+      "title": "VIOLENCE JACK ALL OVAs(1986-1990) WIDESCREEN",
+      "year": "1990",
+      "creator": "Osamu Kamijo, Ichirou Itano, Takuya Wada",
+      "license_url": "",
+      "description": "NOW IN ITS ORIGINAL 1.66:1 ASPECT RATIO NOW IN WIDESCREEN WITH HK VIDEO CD FOOTAGE WARNING: THIS SERIES CONTAINS GRAPHIC SEXUAL VIOLENCE, GRAPHIC VIOLENCE, GRAPHIC SEXUAL ABUSE, TORTURE AND DISTURBING SCENES AND IMAGERY! VIEWER DISCRETION IS STRONGLY ADVISED! FOR ADULT AUDIENCES ONLY! 18+ ONLY! THIS MOVIE SERIES MAY CONTAIN TRANSPHOBIC PORTRAYALS OF TRANS FEMME PEOPLE! Sorry for the lack of subs, it's the only high quality version I could find. VIOLENCE JACK OVA 1: HARLEM BOMBER PLOT: Kanto Hell",
+      "subjects": [
+        "1980s",
+        "1990s",
+        "1986",
+        "1988",
+        "1990",
+        "anime",
+        "OVA",
+        "animation",
+        "Japan",
+        "Japanese film",
+        "Japanese cinema",
+        "horror",
+        "sci-fi",
+        "action",
+        "drama",
+        "Go Nagai",
+        "extreme horror"
+      ],
+      "item_url": "https://archive.org/details/violence-jack-all-ovas",
+      "thumbnail_url": "https://archive.org/services/img/violence-jack-all-ovas",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "spider-man-unlimited-1999-2001",
       "title": "Spider-Man Unlimited (1999 - 2001) Complete",
       "year": "1999",
@@ -7528,36 +7653,6 @@
       ],
       "item_url": "https://archive.org/details/toriko-english-dub",
       "thumbnail_url": "https://archive.org/services/img/toriko-english-dub",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "violence-jack-all-ovas",
-      "title": "VIOLENCE JACK ALL OVAs(1986-1990) WIDESCREEN",
-      "year": "1990",
-      "creator": "Osamu Kamijo, Ichirou Itano, Takuya Wada",
-      "license_url": "",
-      "description": "NOW IN ITS ORIGINAL 1.66:1 ASPECT RATIO NOW IN WIDESCREEN WITH HK VIDEO CD FOOTAGE WARNING: THIS SERIES CONTAINS GRAPHIC SEXUAL VIOLENCE, GRAPHIC VIOLENCE, GRAPHIC SEXUAL ABUSE, TORTURE AND DISTURBING SCENES AND IMAGERY! VIEWER DISCRETION IS STRONGLY ADVISED! FOR ADULT AUDIENCES ONLY! 18+ ONLY! THIS MOVIE SERIES MAY CONTAIN TRANSPHOBIC PORTRAYALS OF TRANS FEMME PEOPLE! Sorry for the lack of subs, it's the only high quality version I could find. VIOLENCE JACK OVA 1: HARLEM BOMBER PLOT: Kanto Hell",
-      "subjects": [
-        "1980s",
-        "1990s",
-        "1986",
-        "1988",
-        "1990",
-        "anime",
-        "OVA",
-        "animation",
-        "Japan",
-        "Japanese film",
-        "Japanese cinema",
-        "horror",
-        "sci-fi",
-        "action",
-        "drama",
-        "Go Nagai",
-        "extreme horror"
-      ],
-      "item_url": "https://archive.org/details/violence-jack-all-ovas",
-      "thumbnail_url": "https://archive.org/services/img/violence-jack-all-ovas",
       "review_status": "needs-review"
     },
     {
@@ -7805,28 +7900,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "1998-nickelodeon-cn-tape-part-3",
-      "title": "1998 Nickelodeon/Cartoon Network Tape Part 3",
-      "year": "1998",
-      "creator": "Nickelodeon, Cartoon Network",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "description": "The last part of my legendary 1998 Nickelodeon and Cartoon Network recording. Starts out with some more What a Cartoon! from August 22, 1998 before cutting to some Nickelodeon from September 1998 to finish off the tape. The Nickelodeon part includes the premiere of the Wild Thornberrys episode 'Gold Fever'. The stuff other than What a Cartoon was recorded on September 10 and 11, 1998 and has some commercials.",
-      "subjects": [
-        "Nickelodeon",
-        "Cartoon Network",
-        "What a Cartoon",
-        "Rugrats",
-        "The Wild Thornberrys",
-        "Rocko's Modern Life",
-        "WOC",
-        "VHS",
-        "1998"
-      ],
-      "item_url": "https://archive.org/details/1998-nickelodeon-cn-tape-part-3",
-      "thumbnail_url": "https://archive.org/services/img/1998-nickelodeon-cn-tape-part-3",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "eekthecats01e01misereekextendedcut",
       "title": "Eek! The Cat",
       "year": "1992",
@@ -7852,6 +7925,28 @@
       ],
       "item_url": "https://archive.org/details/eekthecats01e01misereekextendedcut",
       "thumbnail_url": "https://archive.org/services/img/eekthecats01e01misereekextendedcut",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "1998-nickelodeon-cn-tape-part-3",
+      "title": "1998 Nickelodeon/Cartoon Network Tape Part 3",
+      "year": "1998",
+      "creator": "Nickelodeon, Cartoon Network",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "The last part of my legendary 1998 Nickelodeon and Cartoon Network recording. Starts out with some more What a Cartoon! from August 22, 1998 before cutting to some Nickelodeon from September 1998 to finish off the tape. The Nickelodeon part includes the premiere of the Wild Thornberrys episode 'Gold Fever'. The stuff other than What a Cartoon was recorded on September 10 and 11, 1998 and has some commercials.",
+      "subjects": [
+        "Nickelodeon",
+        "Cartoon Network",
+        "What a Cartoon",
+        "Rugrats",
+        "The Wild Thornberrys",
+        "Rocko's Modern Life",
+        "WOC",
+        "VHS",
+        "1998"
+      ],
+      "item_url": "https://archive.org/details/1998-nickelodeon-cn-tape-part-3",
+      "thumbnail_url": "https://archive.org/services/img/1998-nickelodeon-cn-tape-part-3",
       "review_status": "needs-review"
     },
     {
@@ -7904,31 +7999,6 @@
       ],
       "item_url": "https://archive.org/details/sims_panspermia_1990",
       "thumbnail_url": "https://archive.org/services/img/sims_panspermia_1990",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "vts-01-1_20200929_2234",
-      "title": "ABC Saturday Morning Cartoons 12/20/86 WOC",
-      "year": "1986",
-      "creator": "",
-      "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "description": "VHS transfer. ABC Saturday Morning Cartoons 12/20/86 WOC Pound Puppies - 'How to Found a Pound' Bugs Bunny And Tweety Show - 'Bug's Bunny's Christmas Carol', 'Gift Wrapped', 'Portrait of the Artist as a Young Bunny'",
-      "subjects": [
-        "abc",
-        "vhs",
-        "woc",
-        "saturday",
-        "morning",
-        "cartoon",
-        "1980s",
-        "1986",
-        "commercials. ads",
-        "pound puppies",
-        "bugs bunny",
-        "looney tunes"
-      ],
-      "item_url": "https://archive.org/details/vts-01-1_20200929_2234",
-      "thumbnail_url": "https://archive.org/services/img/vts-01-1_20200929_2234",
       "review_status": "needs-review"
     },
     {
@@ -8820,6 +8890,27 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "curious-george-a-halloween-boo-fest-2013-universal-dvd-video",
+      "title": "Curious George: A Halloween Boo Fest (DVD)",
+      "year": "2013",
+      "creator": "Universal 1440 Entertainment",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "Curious George: A Halloween Boo Fest DVD Video Format DISCIMAGECREATOR Back Cover Text Sound: Dolby Digital 5.1 Video: 1.78:1 Anamorphic Widescreen Running Time: 57 mins Language: English Subtitle: English Region: 1",
+      "subjects": [
+        "DVD",
+        "Universal",
+        "Universal Pictures Home Entertainment",
+        "Universal Studios Home Entertainment",
+        "Universal 1440 Entertainment",
+        "Universal Animation Studios",
+        "Curious George",
+        "PBS Kids"
+      ],
+      "item_url": "https://archive.org/details/curious-george-a-halloween-boo-fest-2013-universal-dvd-video",
+      "thumbnail_url": "https://archive.org/services/img/curious-george-a-halloween-boo-fest-2013-universal-dvd-video",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "69as_20210705",
       "title": "Mickey Mouse and Donald Duck Cartoon Collection: Volume 1 (Laserdisc)",
       "year": "1982",
@@ -8927,27 +9018,6 @@
       ],
       "item_url": "https://archive.org/details/henry-hugglemonster-full-series",
       "thumbnail_url": "https://archive.org/services/img/henry-hugglemonster-full-series",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "curious-george-a-halloween-boo-fest-2013-universal-dvd-video",
-      "title": "Curious George: A Halloween Boo Fest (DVD)",
-      "year": "2013",
-      "creator": "Universal 1440 Entertainment",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "description": "Curious George: A Halloween Boo Fest DVD Video Format DISCIMAGECREATOR Back Cover Text Sound: Dolby Digital 5.1 Video: 1.78:1 Anamorphic Widescreen Running Time: 57 mins Language: English Subtitle: English Region: 1",
-      "subjects": [
-        "DVD",
-        "Universal",
-        "Universal Pictures Home Entertainment",
-        "Universal Studios Home Entertainment",
-        "Universal 1440 Entertainment",
-        "Universal Animation Studios",
-        "Curious George",
-        "PBS Kids"
-      ],
-      "item_url": "https://archive.org/details/curious-george-a-halloween-boo-fest-2013-universal-dvd-video",
-      "thumbnail_url": "https://archive.org/services/img/curious-george-a-halloween-boo-fest-2013-universal-dvd-video",
       "review_status": "needs-review"
     },
     {
@@ -9830,25 +9900,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "vts-01-1_20220905_2056",
-      "title": "ABC Saturday Morning Cartoons (September 1986) Scooby Doo and Jabber-Jaw WOC",
-      "year": "1986",
-      "creator": "",
-      "license_url": "",
-      "description": "Some of these if not all look to be older than 1986. Enjoy! ~CW~",
-      "subjects": [
-        "70s",
-        "80s",
-        "kids",
-        "cartoon",
-        "woc",
-        "morning"
-      ],
-      "item_url": "https://archive.org/details/vts-01-1_20220905_2056",
-      "thumbnail_url": "https://archive.org/services/img/vts-01-1_20220905_2056",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "dofus-book-1-julith",
       "title": "Dofus Book 1 Julith",
       "year": "2015",
@@ -9867,6 +9918,25 @@
       ],
       "item_url": "https://archive.org/details/dofus-book-1-julith",
       "thumbnail_url": "https://archive.org/services/img/dofus-book-1-julith",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "vts-01-1_20220905_2056",
+      "title": "ABC Saturday Morning Cartoons (September 1986) Scooby Doo and Jabber-Jaw WOC",
+      "year": "1986",
+      "creator": "",
+      "license_url": "",
+      "description": "Some of these if not all look to be older than 1986. Enjoy! ~CW~",
+      "subjects": [
+        "70s",
+        "80s",
+        "kids",
+        "cartoon",
+        "woc",
+        "morning"
+      ],
+      "item_url": "https://archive.org/details/vts-01-1_20220905_2056",
+      "thumbnail_url": "https://archive.org/services/img/vts-01-1_20220905_2056",
       "review_status": "needs-review"
     },
     {
@@ -10071,6 +10141,29 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "jackie-robinson-is-the-first-black-baseball-player-charlie-bro-2010",
+      "title": "Most Offensive Videos",
+      "year": "",
+      "creator": "",
+      "license_url": "",
+      "description": "https://www.mostoffensivevideo.com/ The History of mostoffensivevideo.com You know you've made an impact when you walk into a WalMart and see an official Charlie Brown T-Shirt for sale that says 'It's all good in the hood.' For over ten years, mostoffensivevideo.com has been producing comedy parodies on the internet. What originally started as a VHS Video holiday card for a few friends in 2002 with 'A Charlie Brown Kwanzaa' quickly turned into an overnight viral video phenomenon on the internet,",
+      "subjects": [
+        "most offensive videos",
+        "charlie brown kwanzaa",
+        "cartoon dubs",
+        "fat albert",
+        "charlie brown dubs",
+        "memes",
+        "dubs",
+        "dolemite",
+        "parodies",
+        "cartoon parodies"
+      ],
+      "item_url": "https://archive.org/details/jackie-robinson-is-the-first-black-baseball-player-charlie-bro-2010",
+      "thumbnail_url": "https://archive.org/services/img/jackie-robinson-is-the-first-black-baseball-player-charlie-bro-2010",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "youtube-4WoXF-AEnho",
       "title": "Dora 'City Girl' Bikini Poolwear lookbook",
       "year": "2023",
@@ -10160,29 +10253,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "jackie-robinson-is-the-first-black-baseball-player-charlie-bro-2010",
-      "title": "Most Offensive Videos",
-      "year": "",
-      "creator": "",
-      "license_url": "",
-      "description": "https://www.mostoffensivevideo.com/ The History of mostoffensivevideo.com You know you've made an impact when you walk into a WalMart and see an official Charlie Brown T-Shirt for sale that says 'It's all good in the hood.' For over ten years, mostoffensivevideo.com has been producing comedy parodies on the internet. What originally started as a VHS Video holiday card for a few friends in 2002 with 'A Charlie Brown Kwanzaa' quickly turned into an overnight viral video phenomenon on the internet,",
-      "subjects": [
-        "most offensive videos",
-        "charlie brown kwanzaa",
-        "cartoon dubs",
-        "fat albert",
-        "charlie brown dubs",
-        "memes",
-        "dubs",
-        "dolemite",
-        "parodies",
-        "cartoon parodies"
-      ],
-      "item_url": "https://archive.org/details/jackie-robinson-is-the-first-black-baseball-player-charlie-bro-2010",
-      "thumbnail_url": "https://archive.org/services/img/jackie-robinson-is-the-first-black-baseball-player-charlie-bro-2010",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "walt-disney-home-video",
       "title": "Beauty and the Beast: The Enchanted Christmas (1997 Film)",
       "year": "",
@@ -10254,24 +10324,29 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "tape25cartoonnetworkboomerangvol2",
-      "title": "Tape 25- CARTOON NETWORK-BOOMERANG VOL. 2 (Foster's Home for Imaginary Friends) (2012-2013, 2015)",
-      "year": "2012",
-      "creator": "MBsVCR",
+      "identifier": "dragon-ball-z-133-148-toonami",
+      "title": "Dragon Ball Z Episode 133 - The Monster is Coming (Original Toonami Broadcast)",
+      "year": "2021",
+      "creator": "",
       "license_url": "",
-      "description": "1. Good Wilt Hunting (with commercials) (Cartoon Network, 2013) 2. The Big Cheese (without commercials) (Boomerang, 2012) 3. Squeakerboxxx (without commercials) (Boomerang, 2013) 4. Race For Your Life, Mac and Bloo! (Mac ending) (with commercials) (Boomerang, 2015)",
+      "description": "Dragon Ball Z - Android Saga - Episode 133 - The Monster is Coming - Toonami - Original Funimation Dub Credit to RetroCCN for the Recording.",
       "subjects": [
-        "mbsvcr",
-        "vhs",
-        "vhs tape",
-        "cartoon network",
-        "boomerang",
-        "foster's",
-        "foster's home",
-        "foster's home for imaginary friends"
+        "Anime",
+        "Toonami",
+        "DBZ",
+        "DBZ Toonami",
+        "Dragonball Z",
+        "Cartoon Network",
+        "Dragonball",
+        "Dragon ball Z",
+        "Dragon ball",
+        "anime",
+        "dbz",
+        "Dragon Ball Z",
+        "vhs"
       ],
-      "item_url": "https://archive.org/details/tape25cartoonnetworkboomerangvol2",
-      "thumbnail_url": "https://archive.org/services/img/tape25cartoonnetworkboomerangvol2",
+      "item_url": "https://archive.org/details/dragon-ball-z-133-148-toonami",
+      "thumbnail_url": "https://archive.org/services/img/dragon-ball-z-133-148-toonami",
       "review_status": "needs-review"
     },
     {
@@ -10495,32 +10570,6 @@
       ],
       "item_url": "https://archive.org/details/WorkingD1957",
       "thumbnail_url": "https://archive.org/services/img/WorkingD1957",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "dragon-ball-z-133-148-toonami",
-      "title": "Dragon Ball Z Episode 133 - The Monster is Coming (Original Toonami Broadcast)",
-      "year": "2021",
-      "creator": "",
-      "license_url": "",
-      "description": "Dragon Ball Z - Android Saga - Episode 133 - The Monster is Coming - Toonami - Original Funimation Dub Credit to RetroCCN for the Recording.",
-      "subjects": [
-        "Anime",
-        "Toonami",
-        "DBZ",
-        "DBZ Toonami",
-        "Dragonball Z",
-        "Cartoon Network",
-        "Dragonball",
-        "Dragon ball Z",
-        "Dragon ball",
-        "anime",
-        "dbz",
-        "Dragon Ball Z",
-        "vhs"
-      ],
-      "item_url": "https://archive.org/details/dragon-ball-z-133-148-toonami",
-      "thumbnail_url": "https://archive.org/services/img/dragon-ball-z-133-148-toonami",
       "review_status": "needs-review"
     },
     {
@@ -10805,6 +10854,27 @@
       ],
       "item_url": "https://archive.org/details/super-robot-monkey-team-hyperforce-go",
       "thumbnail_url": "https://archive.org/services/img/super-robot-monkey-team-hyperforce-go",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "tape25cartoonnetworkboomerangvol2",
+      "title": "Tape 25- CARTOON NETWORK-BOOMERANG VOL. 2 (Foster's Home for Imaginary Friends) (2012-2013, 2015)",
+      "year": "2012",
+      "creator": "MBsVCR",
+      "license_url": "",
+      "description": "1. Good Wilt Hunting (with commercials) (Cartoon Network, 2013) 2. The Big Cheese (without commercials) (Boomerang, 2012) 3. Squeakerboxxx (without commercials) (Boomerang, 2013) 4. Race For Your Life, Mac and Bloo! (Mac ending) (with commercials) (Boomerang, 2015)",
+      "subjects": [
+        "mbsvcr",
+        "vhs",
+        "vhs tape",
+        "cartoon network",
+        "boomerang",
+        "foster's",
+        "foster's home",
+        "foster's home for imaginary friends"
+      ],
+      "item_url": "https://archive.org/details/tape25cartoonnetworkboomerangvol2",
+      "thumbnail_url": "https://archive.org/services/img/tape25cartoonnetworkboomerangvol2",
       "review_status": "needs-review"
     },
     {
@@ -11095,6 +11165,35 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "when-the-wind-blows-1986",
+      "title": "When The Wind Blows (1986)",
+      "year": "1986",
+      "creator": "Jimmy T. Murakami",
+      "license_url": "",
+      "description": "When the Wind Blows is a 1986 British adult animated disaster film directed by Jimmy Murakami based on Raymond Briggs' comic book or graphic novel of the same name. The film stars the voices of John Mills and Peggy Ashcroft as the two main characters and was scored by Roger Waters. The film recounts a rural English couple's attempt to survive a nearby nuclear attack and maintain a sense of normality in the subsequent fallout and nuclear winter.",
+      "subjects": [
+        "When the Wind Blows",
+        "Jimmy T. Murakami",
+        "Raymond Briggs",
+        "John Coates",
+        "Peggy Ashcroft",
+        "John Mills",
+        "David Bowie",
+        "Roger Waters",
+        "John Cary",
+        "Robin Houston",
+        "Lord David Dundas",
+        "Matt Irving",
+        "James Russell",
+        "Animation",
+        "Nuclear Winter",
+        "Nuclear Fallout"
+      ],
+      "item_url": "https://archive.org/details/when-the-wind-blows-1986",
+      "thumbnail_url": "https://archive.org/services/img/when-the-wind-blows-1986",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "StimpysCartoonShow",
       "title": "Stimpy's Cartoon Show (Original 1994 Airing)",
       "year": "1994",
@@ -11124,35 +11223,6 @@
       ],
       "item_url": "https://archive.org/details/TheAdventuresOfPinocchio1978EnglishVersion",
       "thumbnail_url": "https://archive.org/services/img/TheAdventuresOfPinocchio1978EnglishVersion",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "when-the-wind-blows-1986",
-      "title": "When The Wind Blows (1986)",
-      "year": "1986",
-      "creator": "Jimmy T. Murakami",
-      "license_url": "",
-      "description": "When the Wind Blows is a 1986 British adult animated disaster film directed by Jimmy Murakami based on Raymond Briggs' comic book or graphic novel of the same name. The film stars the voices of John Mills and Peggy Ashcroft as the two main characters and was scored by Roger Waters. The film recounts a rural English couple's attempt to survive a nearby nuclear attack and maintain a sense of normality in the subsequent fallout and nuclear winter.",
-      "subjects": [
-        "When the Wind Blows",
-        "Jimmy T. Murakami",
-        "Raymond Briggs",
-        "John Coates",
-        "Peggy Ashcroft",
-        "John Mills",
-        "David Bowie",
-        "Roger Waters",
-        "John Cary",
-        "Robin Houston",
-        "Lord David Dundas",
-        "Matt Irving",
-        "James Russell",
-        "Animation",
-        "Nuclear Winter",
-        "Nuclear Fallout"
-      ],
-      "item_url": "https://archive.org/details/when-the-wind-blows-1986",
-      "thumbnail_url": "https://archive.org/services/img/when-the-wind-blows-1986",
       "review_status": "needs-review"
     },
     {
@@ -11807,6 +11877,39 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "franklin-and-friends-deep-sea-voyage",
+      "title": "Franklin (the Turtle) TV SHOW",
+      "year": "",
+      "creator": "",
+      "license_url": "",
+      "description": "Canadian TV Show 'Franklin' 1997 - 2004",
+      "subjects": [
+        "canadian",
+        "cananda",
+        "tv",
+        "tvshow",
+        "turtle",
+        "kids",
+        "cartoon",
+        "animation"
+      ],
+      "item_url": "https://archive.org/details/franklin-and-friends-deep-sea-voyage",
+      "thumbnail_url": "https://archive.org/services/img/franklin-and-friends-deep-sea-voyage",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "son-of-the-white-mare-fehe-rlo-fia-1981",
+      "title": "SON OF THE WHITE MARE ( FEHÉ RLÓ FIA) 1981",
+      "year": "1981",
+      "creator": "",
+      "license_url": "",
+      "description": "Animation film by Hungarian creator Marcell Jankovics",
+      "subjects": "animation",
+      "item_url": "https://archive.org/details/son-of-the-white-mare-fehe-rlo-fia-1981",
+      "thumbnail_url": "https://archive.org/services/img/son-of-the-white-mare-fehe-rlo-fia-1981",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "TAB_BLoSC",
       "title": "Buzz Lightyear of Star Command: The Adventure Begins",
       "year": "2000",
@@ -11857,39 +11960,6 @@
       ],
       "item_url": "https://archive.org/details/runaway-brain-4-k-ftdepot",
       "thumbnail_url": "https://archive.org/services/img/runaway-brain-4-k-ftdepot",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "franklin-and-friends-deep-sea-voyage",
-      "title": "Franklin (the Turtle) TV SHOW",
-      "year": "",
-      "creator": "",
-      "license_url": "",
-      "description": "Canadian TV Show 'Franklin' 1997 - 2004",
-      "subjects": [
-        "canadian",
-        "cananda",
-        "tv",
-        "tvshow",
-        "turtle",
-        "kids",
-        "cartoon",
-        "animation"
-      ],
-      "item_url": "https://archive.org/details/franklin-and-friends-deep-sea-voyage",
-      "thumbnail_url": "https://archive.org/services/img/franklin-and-friends-deep-sea-voyage",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "son-of-the-white-mare-fehe-rlo-fia-1981",
-      "title": "SON OF THE WHITE MARE ( FEHÉ RLÓ FIA) 1981",
-      "year": "1981",
-      "creator": "",
-      "license_url": "",
-      "description": "Animation film by Hungarian creator Marcell Jankovics",
-      "subjects": "animation",
-      "item_url": "https://archive.org/details/son-of-the-white-mare-fehe-rlo-fia-1981",
-      "thumbnail_url": "https://archive.org/services/img/son-of-the-white-mare-fehe-rlo-fia-1981",
       "review_status": "needs-review"
     },
     {
@@ -11945,6 +12015,22 @@
       ],
       "item_url": "https://archive.org/details/Felix_inHollywood_NoAudio",
       "thumbnail_url": "https://archive.org/services/img/Felix_inHollywood_NoAudio",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "wapwon.-com-urotsukidoji-legend-of-the-demon-womb",
+      "title": "Urotsukidoji Legend Of The Demon Womb",
+      "year": "2022",
+      "creator": "Hideki Takayama",
+      "license_url": "",
+      "description": "Unbeknownst to Jyaku and Megumi, in 1944, the Nazis attempted to summon the Overfiend's nemesis: the Lord of Chaos (Kyō-Ō). Top scientist Dr. Münchhausen and his son invented a perverse death-rape machine to summon the Lord of Chaos—but the machine overloaded; and helped to destroy half of Berlin —leaving Münchhausen II alive, but psychologically scarred.",
+      "subjects": [
+        "adult content",
+        "anime",
+        "Japanese animation"
+      ],
+      "item_url": "https://archive.org/details/wapwon.-com-urotsukidoji-legend-of-the-demon-womb",
+      "thumbnail_url": "https://archive.org/services/img/wapwon.-com-urotsukidoji-legend-of-the-demon-womb",
       "review_status": "needs-review"
     },
     {
@@ -12091,6 +12177,18 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "tigger-movie",
+      "title": "Disney's The Tigger Movie",
+      "year": "2000",
+      "creator": "Walt Disney Productions",
+      "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "description": "Bloķēts no YouTube. Blocked from YouTube. Заблокировано на YouTube.",
+      "subjects": "Animation.",
+      "item_url": "https://archive.org/details/tigger-movie",
+      "thumbnail_url": "https://archive.org/services/img/tigger-movie",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "secret-mountain-fort-awesome",
       "title": "Secret Mountain Fort Awesome Complete Series",
       "year": "2011",
@@ -12104,18 +12202,6 @@
       ],
       "item_url": "https://archive.org/details/secret-mountain-fort-awesome",
       "thumbnail_url": "https://archive.org/services/img/secret-mountain-fort-awesome",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "tigger-movie",
-      "title": "Disney's The Tigger Movie",
-      "year": "2000",
-      "creator": "Walt Disney Productions",
-      "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "description": "Bloķēts no YouTube. Blocked from YouTube. Заблокировано на YouTube.",
-      "subjects": "Animation.",
-      "item_url": "https://archive.org/details/tigger-movie",
-      "thumbnail_url": "https://archive.org/services/img/tigger-movie",
       "review_status": "needs-review"
     },
     {
@@ -12138,22 +12224,6 @@
       ],
       "item_url": "https://archive.org/details/protectors_of_the_universe_korean_animation",
       "thumbnail_url": "https://archive.org/services/img/protectors_of_the_universe_korean_animation",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "wapwon.-com-urotsukidoji-legend-of-the-demon-womb",
-      "title": "Urotsukidoji Legend Of The Demon Womb",
-      "year": "2022",
-      "creator": "Hideki Takayama",
-      "license_url": "",
-      "description": "Unbeknownst to Jyaku and Megumi, in 1944, the Nazis attempted to summon the Overfiend's nemesis: the Lord of Chaos (Kyō-Ō). Top scientist Dr. Münchhausen and his son invented a perverse death-rape machine to summon the Lord of Chaos—but the machine overloaded; and helped to destroy half of Berlin —leaving Münchhausen II alive, but psychologically scarred.",
-      "subjects": [
-        "adult content",
-        "anime",
-        "Japanese animation"
-      ],
-      "item_url": "https://archive.org/details/wapwon.-com-urotsukidoji-legend-of-the-demon-womb",
-      "thumbnail_url": "https://archive.org/services/img/wapwon.-com-urotsukidoji-legend-of-the-demon-womb",
       "review_status": "needs-review"
     },
     {
@@ -12284,18 +12354,6 @@
       ],
       "item_url": "https://archive.org/details/396AS",
       "thumbnail_url": "https://archive.org/services/img/396AS",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "cartoon-capcut-template-4",
-      "title": "cartoon-capcut-template-4",
-      "year": "",
-      "creator": "",
-      "license_url": "",
-      "description": "cartoon capcut template",
-      "subjects": "capcut template",
-      "item_url": "https://archive.org/details/cartoon-capcut-template-4",
-      "thumbnail_url": "https://archive.org/services/img/cartoon-capcut-template-4",
       "review_status": "needs-review"
     },
     {
@@ -12471,6 +12529,18 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "cartoon-capcut-template-4",
+      "title": "cartoon-capcut-template-4",
+      "year": "",
+      "creator": "",
+      "license_url": "",
+      "description": "cartoon capcut template",
+      "subjects": "capcut template",
+      "item_url": "https://archive.org/details/cartoon-capcut-template-4",
+      "thumbnail_url": "https://archive.org/services/img/cartoon-capcut-template-4",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "schoolhouse-rock-30th",
       "title": "Schoolhouse Rock ★ Emmy Award Winning TV Series - with Subtitles and MKV",
       "year": "1973",
@@ -12514,6 +12584,28 @@
       ],
       "item_url": "https://archive.org/details/opportunities_unlimited",
       "thumbnail_url": "https://archive.org/services/img/opportunities_unlimited",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "do-you-have-any-idea-how-fast-you-were-going",
+      "title": "Do you have any idea how fast you were going",
+      "year": "2021",
+      "creator": "LazBlockStudio",
+      "license_url": "",
+      "description": "The description says: Do you have any idea how fast you were going GeorgeNotFound & Dream - Minecraft Animation #shorts #minecraftshorts #short help me ● Sign up for my channel ● Comment and cut this video ● Sharing this video with your friends ● Twitter https://twitter.com/LazBlockStudio ● TikTok: https://www.tiktok.com/@lazblockstudio",
+      "subjects": [
+        "Youtube",
+        "animation",
+        "Minecraft",
+        "copyright infringement",
+        "funny",
+        "short",
+        "policewoman",
+        "speeding",
+        "sexy"
+      ],
+      "item_url": "https://archive.org/details/do-you-have-any-idea-how-fast-you-were-going",
+      "thumbnail_url": "https://archive.org/services/img/do-you-have-any-idea-how-fast-you-were-going",
       "review_status": "needs-review"
     },
     {
@@ -12580,28 +12672,6 @@
       "subjects": "lagu anak",
       "item_url": "https://archive.org/details/MenghafalHurufLatinABCDHDPart6KastariAnimationOfficial",
       "thumbnail_url": "https://archive.org/services/img/MenghafalHurufLatinABCDHDPart6KastariAnimationOfficial",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "do-you-have-any-idea-how-fast-you-were-going",
-      "title": "Do you have any idea how fast you were going",
-      "year": "2021",
-      "creator": "LazBlockStudio",
-      "license_url": "",
-      "description": "The description says: Do you have any idea how fast you were going GeorgeNotFound & Dream - Minecraft Animation #shorts #minecraftshorts #short help me ● Sign up for my channel ● Comment and cut this video ● Sharing this video with your friends ● Twitter https://twitter.com/LazBlockStudio ● TikTok: https://www.tiktok.com/@lazblockstudio",
-      "subjects": [
-        "Youtube",
-        "animation",
-        "Minecraft",
-        "copyright infringement",
-        "funny",
-        "short",
-        "policewoman",
-        "speeding",
-        "sexy"
-      ],
-      "item_url": "https://archive.org/details/do-you-have-any-idea-how-fast-you-were-going",
-      "thumbnail_url": "https://archive.org/services/img/do-you-have-any-idea-how-fast-you-were-going",
       "review_status": "needs-review"
     },
     {
@@ -12986,32 +13056,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "vts-01-1_20200929",
-      "title": "ABC Saturday Morning Cartoons 12/19/81 WOC",
-      "year": "1981",
-      "creator": "",
-      "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "description": "VHS transfer. 2 hour block of Cartoons and Commercials from ABC Saturday Morning December 19,1981 ABC 12/19/81 SATURDAY MORNING CARTOONS(2 Hour Block With Original Commercials) Scooby Doo And Scrappy Doo(A Fright At The Opera) Richie Rich(Untitled Riches Episode) Richie Rich(Untitled Gems Episode) Scooby Doo And Scrappy Doo(Invasion Of The Scooby Snatchers) Richie Rich(Untitled Treasure Chest Episode) Scooby Doo And Scrappy Doo(Scooby And The Bandit) Richie Rich(Untitled Gems Episode) Richie Ric",
-      "subjects": [
-        "abc",
-        "vhs",
-        "woc",
-        "saturday",
-        "morning",
-        "cartoon",
-        "1980s",
-        "1981",
-        "commercials. ads",
-        "scooby doo",
-        "richie rich",
-        "goldie gold",
-        "thundarr"
-      ],
-      "item_url": "https://archive.org/details/vts-01-1_20200929",
-      "thumbnail_url": "https://archive.org/services/img/vts-01-1_20200929",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "Collectionof90sCommercials",
       "title": "Collection of 90s Commercials",
       "year": "",
@@ -13222,6 +13266,32 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "vts-01-1_20200929",
+      "title": "ABC Saturday Morning Cartoons 12/19/81 WOC",
+      "year": "1981",
+      "creator": "",
+      "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "description": "VHS transfer. 2 hour block of Cartoons and Commercials from ABC Saturday Morning December 19,1981 ABC 12/19/81 SATURDAY MORNING CARTOONS(2 Hour Block With Original Commercials) Scooby Doo And Scrappy Doo(A Fright At The Opera) Richie Rich(Untitled Riches Episode) Richie Rich(Untitled Gems Episode) Scooby Doo And Scrappy Doo(Invasion Of The Scooby Snatchers) Richie Rich(Untitled Treasure Chest Episode) Scooby Doo And Scrappy Doo(Scooby And The Bandit) Richie Rich(Untitled Gems Episode) Richie Ric",
+      "subjects": [
+        "abc",
+        "vhs",
+        "woc",
+        "saturday",
+        "morning",
+        "cartoon",
+        "1980s",
+        "1981",
+        "commercials. ads",
+        "scooby doo",
+        "richie rich",
+        "goldie gold",
+        "thundarr"
+      ],
+      "item_url": "https://archive.org/details/vts-01-1_20200929",
+      "thumbnail_url": "https://archive.org/services/img/vts-01-1_20200929",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "magical-doremi-sharp-en-espanol-latino",
       "title": "Magical Doremi Sharp en Español Latino",
       "year": "2009",
@@ -13259,6 +13329,24 @@
       ],
       "item_url": "https://archive.org/details/the-incredible-hulk-1982",
       "thumbnail_url": "https://archive.org/services/img/the-incredible-hulk-1982",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "dragonball-z-movies",
+      "title": "Dragonball Z Movies",
+      "year": "2023",
+      "creator": "@nWaREZ",
+      "license_url": "",
+      "description": "Dragonball Z movies that I have so far..",
+      "subjects": [
+        "dragonball",
+        "dragon ball",
+        "movies",
+        "anime",
+        "cartoon"
+      ],
+      "item_url": "https://archive.org/details/dragonball-z-movies",
+      "thumbnail_url": "https://archive.org/services/img/dragonball-z-movies",
       "review_status": "needs-review"
     },
     {
@@ -13496,6 +13584,24 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "doctor-who-1963-animations",
+      "title": "Doctor Who (1963) Animated Pack",
+      "year": "",
+      "creator": "",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "Mega pack of the animations of Doctor Who (1963) lost episodes. Up to (and including) The Abominable Snowmen 30/03/2023 - Fixed S05E06 - Abominable Snowmen (2) so it's now correctly animated",
+      "subjects": [
+        "tv",
+        "doctor who",
+        "1963",
+        "animation",
+        "reconstruction"
+      ],
+      "item_url": "https://archive.org/details/doctor-who-1963-animations",
+      "thumbnail_url": "https://archive.org/services/img/doctor-who-1963-animations",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "blue-dragon-tv-rip-collection_202206",
       "title": "Blue Dragon (TV Rip) Collection",
       "year": "2007",
@@ -13531,24 +13637,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "dragonball-z-movies",
-      "title": "Dragonball Z Movies",
-      "year": "2023",
-      "creator": "@nWaREZ",
-      "license_url": "",
-      "description": "Dragonball Z movies that I have so far..",
-      "subjects": [
-        "dragonball",
-        "dragon ball",
-        "movies",
-        "anime",
-        "cartoon"
-      ],
-      "item_url": "https://archive.org/details/dragonball-z-movies",
-      "thumbnail_url": "https://archive.org/services/img/dragonball-z-movies",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "penalty",
       "title": "Penalty!",
       "year": "2004",
@@ -13562,24 +13650,6 @@
       ],
       "item_url": "https://archive.org/details/penalty",
       "thumbnail_url": "https://archive.org/services/img/penalty",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "doctor-who-1963-animations",
-      "title": "Doctor Who (1963) Animated Pack",
-      "year": "",
-      "creator": "",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "description": "Mega pack of the animations of Doctor Who (1963) lost episodes. Up to (and including) The Abominable Snowmen 30/03/2023 - Fixed S05E06 - Abominable Snowmen (2) so it's now correctly animated",
-      "subjects": [
-        "tv",
-        "doctor who",
-        "1963",
-        "animation",
-        "reconstruction"
-      ],
-      "item_url": "https://archive.org/details/doctor-who-1963-animations",
-      "thumbnail_url": "https://archive.org/services/img/doctor-who-1963-animations",
       "review_status": "needs-review"
     },
     {
@@ -13607,107 +13677,6 @@
       ],
       "item_url": "https://archive.org/details/youtube-lnG_yYe80es",
       "thumbnail_url": "https://archive.org/services/img/youtube-lnG_yYe80es",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "arctic_giant_ipod",
-      "title": "Arctic Giant",
-      "year": "1942",
-      "creator": "Max Fleischer",
-      "license_url": "http://creativecommons.org/licenses/publicdomain/",
-      "description": "Superman must stop a rampaging dinosaur.",
-      "subjects": [
-        "superman",
-        "animation"
-      ],
-      "item_url": "https://archive.org/details/arctic_giant_ipod",
-      "thumbnail_url": "https://archive.org/services/img/arctic_giant_ipod",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "Medicated_Baby_Heads",
-      "title": "Neurotically Yours :: Medicated Baby Heads",
-      "year": "2005",
-      "creator": "Jonathan Ian Mathes",
-      "license_url": "http://creativecommons.org/licenses/by-nc-nd/2.5/",
-      "description": "This is one many episodes of Neurotically Yours, the cult web toon showcased at www.illwillpress.com. The series revolves around a sarcastic squirrel, Foamy and his goth chick owner, Germaine. In this episodes, Foamy's friend, the jittery pill-popping Pilz-E baby sits so he can raise some money to pay for his prescriptions.",
-      "subjects": "\"Foamy The Squirrel\",\"Neurotically Yours\",\"ill will press\",\"Goth\",\"Cult\",\"Cartoon\"",
-      "item_url": "https://archive.org/details/Medicated_Baby_Heads",
-      "thumbnail_url": "https://archive.org/services/img/Medicated_Baby_Heads",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "heavy-traffic-1973",
-      "title": "Heavy Traffic (1973)",
-      "year": "1973",
-      "creator": "Ralph Bakshi",
-      "license_url": "",
-      "description": "Heavy Traffic written by Ralph Bakshi directed by Ralph Bakshi released 1973.08.08",
-      "subjects": [
-        "heavy traffic",
-        "motion picture",
-        "feature film",
-        "animated film",
-        "adult animation",
-        "cartoons",
-        "ralph bakshi",
-        "CartoonDigest",
-        "purpleX",
-        "fanatical"
-      ],
-      "item_url": "https://archive.org/details/heavy-traffic-1973",
-      "thumbnail_url": "https://archive.org/services/img/heavy-traffic-1973",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "AdventuresOfTheGalaxyRangers05SmugglersGauntlet",
-      "title": "The Adventures of the Galaxy Rangers-epsiodes (1-65)",
-      "year": "",
-      "creator": "",
-      "license_url": "",
-      "description": "The Adventures of the Galaxy Rangers",
-      "subjects": [
-        "Space Western",
-        "Action/Adventure",
-        "action",
-        "adventure",
-        "animation",
-        "fantasy",
-        "The Adventures of the Galaxy Rangers"
-      ],
-      "item_url": "https://archive.org/details/AdventuresOfTheGalaxyRangers05SmugglersGauntlet",
-      "thumbnail_url": "https://archive.org/services/img/AdventuresOfTheGalaxyRangers05SmugglersGauntlet",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "DBZ-Cloverway-Episodes",
-      "title": "Dragon Ball Z (Cloverway LATAM dub) - All Episodes (Original Master Tapes, TV + VHS rips INCOMPLETE)",
-      "year": "1997",
-      "creator": "Toei Animation, Cloverway, InterTrack",
-      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-      "description": "Found some episodes of the Latin American Spanish dub of 'Dragon Ball Z' in their original master tape forms. There are most episodes that are ripped from VHS tapes, even though some episodes are broadcast recordings from TV channels in all of Latin America. It's incomplete due to some episodes are hard to find in its original master tape form, unlike the remastered and fan-remastered (e.g: DBOX-synced) versions. Episodes of the LATAM dub of the Buu Saga are ripped from Cartoon Network's broadca",
-      "subjects": [
-        "Dragon Ball",
-        "Dragon Ball Z",
-        "Anime",
-        "Cloverway",
-        "Toei",
-        "Toei Animation",
-        "Spanish",
-        "Latin America",
-        "Latin American",
-        "Latin American Spanish",
-        "Latino",
-        "VHS",
-        "VHS rip",
-        "TV",
-        "TV rip",
-        "VHS Vault",
-        "InterTrack",
-        "Cartoon Network"
-      ],
-      "item_url": "https://archive.org/details/DBZ-Cloverway-Episodes",
-      "thumbnail_url": "https://archive.org/services/img/DBZ-Cloverway-Episodes",
       "review_status": "needs-review"
     },
     {
@@ -13834,6 +13803,107 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "arctic_giant_ipod",
+      "title": "Arctic Giant",
+      "year": "1942",
+      "creator": "Max Fleischer",
+      "license_url": "http://creativecommons.org/licenses/publicdomain/",
+      "description": "Superman must stop a rampaging dinosaur.",
+      "subjects": [
+        "superman",
+        "animation"
+      ],
+      "item_url": "https://archive.org/details/arctic_giant_ipod",
+      "thumbnail_url": "https://archive.org/services/img/arctic_giant_ipod",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "Medicated_Baby_Heads",
+      "title": "Neurotically Yours :: Medicated Baby Heads",
+      "year": "2005",
+      "creator": "Jonathan Ian Mathes",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/2.5/",
+      "description": "This is one many episodes of Neurotically Yours, the cult web toon showcased at www.illwillpress.com. The series revolves around a sarcastic squirrel, Foamy and his goth chick owner, Germaine. In this episodes, Foamy's friend, the jittery pill-popping Pilz-E baby sits so he can raise some money to pay for his prescriptions.",
+      "subjects": "\"Foamy The Squirrel\",\"Neurotically Yours\",\"ill will press\",\"Goth\",\"Cult\",\"Cartoon\"",
+      "item_url": "https://archive.org/details/Medicated_Baby_Heads",
+      "thumbnail_url": "https://archive.org/services/img/Medicated_Baby_Heads",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "heavy-traffic-1973",
+      "title": "Heavy Traffic (1973)",
+      "year": "1973",
+      "creator": "Ralph Bakshi",
+      "license_url": "",
+      "description": "Heavy Traffic written by Ralph Bakshi directed by Ralph Bakshi released 1973.08.08",
+      "subjects": [
+        "heavy traffic",
+        "motion picture",
+        "feature film",
+        "animated film",
+        "adult animation",
+        "cartoons",
+        "ralph bakshi",
+        "CartoonDigest",
+        "purpleX",
+        "fanatical"
+      ],
+      "item_url": "https://archive.org/details/heavy-traffic-1973",
+      "thumbnail_url": "https://archive.org/services/img/heavy-traffic-1973",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "AdventuresOfTheGalaxyRangers05SmugglersGauntlet",
+      "title": "The Adventures of the Galaxy Rangers-epsiodes (1-65)",
+      "year": "",
+      "creator": "",
+      "license_url": "",
+      "description": "The Adventures of the Galaxy Rangers",
+      "subjects": [
+        "Space Western",
+        "Action/Adventure",
+        "action",
+        "adventure",
+        "animation",
+        "fantasy",
+        "The Adventures of the Galaxy Rangers"
+      ],
+      "item_url": "https://archive.org/details/AdventuresOfTheGalaxyRangers05SmugglersGauntlet",
+      "thumbnail_url": "https://archive.org/services/img/AdventuresOfTheGalaxyRangers05SmugglersGauntlet",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "DBZ-Cloverway-Episodes",
+      "title": "Dragon Ball Z (Cloverway LATAM dub) - All Episodes (Original Master Tapes, TV + VHS rips INCOMPLETE)",
+      "year": "1997",
+      "creator": "Toei Animation, Cloverway, InterTrack",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "description": "Found some episodes of the Latin American Spanish dub of 'Dragon Ball Z' in their original master tape forms. There are most episodes that are ripped from VHS tapes, even though some episodes are broadcast recordings from TV channels in all of Latin America. It's incomplete due to some episodes are hard to find in its original master tape form, unlike the remastered and fan-remastered (e.g: DBOX-synced) versions. Episodes of the LATAM dub of the Buu Saga are ripped from Cartoon Network's broadca",
+      "subjects": [
+        "Dragon Ball",
+        "Dragon Ball Z",
+        "Anime",
+        "Cloverway",
+        "Toei",
+        "Toei Animation",
+        "Spanish",
+        "Latin America",
+        "Latin American",
+        "Latin American Spanish",
+        "Latino",
+        "VHS",
+        "VHS rip",
+        "TV",
+        "TV rip",
+        "VHS Vault",
+        "InterTrack",
+        "Cartoon Network"
+      ],
+      "item_url": "https://archive.org/details/DBZ-Cloverway-Episodes",
+      "thumbnail_url": "https://archive.org/services/img/DBZ-Cloverway-Episodes",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "youtube-vF2YACrLP8w",
       "title": "六四天安门事件 《3小时纪录片》 大陸禁片 Tiananmen Square protests",
       "year": "2012",
@@ -13917,6 +13987,40 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "golden-boy-sub-episode-001",
+      "title": "Golden Boy Sub Episode 001",
+      "year": "1995",
+      "creator": "Tatsuya Egawa",
+      "license_url": "",
+      "description": "Golden Boy is a Japanese comedy manga series written and illustrated by Tatsuya Egawa about a 25-year-old freeter, pervert, and 'travelling student' named Kintaro Oe. The manga was originally serialized in Shueisha's Super Jump starting in 1992, with the first collected volume released the following year.",
+      "subjects": [
+        "Anime",
+        "Golden Boy",
+        "Tatsuya Egawa",
+        "Ecchi",
+        "Wandering Student",
+        "Kintaro Oe",
+        "OVA",
+        "Cel Animation",
+        "A.P.P.P",
+        "Comedy",
+        "Animation",
+        "Sex comedy",
+        "Action fiction",
+        "Study",
+        "Biker",
+        "Active learner",
+        "Active learning",
+        "extreme",
+        "Educational",
+        "Golden",
+        "Boy"
+      ],
+      "item_url": "https://archive.org/details/golden-boy-sub-episode-001",
+      "thumbnail_url": "https://archive.org/services/img/golden-boy-sub-episode-001",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "CodeMonkeysSeason2",
       "title": "Code Monkeys Season 2",
       "year": "2008",
@@ -13967,40 +14071,6 @@
       "subjects": "habib",
       "item_url": "https://archive.org/details/animslam",
       "thumbnail_url": "https://archive.org/services/img/animslam",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "golden-boy-sub-episode-001",
-      "title": "Golden Boy Sub Episode 001",
-      "year": "1995",
-      "creator": "Tatsuya Egawa",
-      "license_url": "",
-      "description": "Golden Boy is a Japanese comedy manga series written and illustrated by Tatsuya Egawa about a 25-year-old freeter, pervert, and 'travelling student' named Kintaro Oe. The manga was originally serialized in Shueisha's Super Jump starting in 1992, with the first collected volume released the following year.",
-      "subjects": [
-        "Anime",
-        "Golden Boy",
-        "Tatsuya Egawa",
-        "Ecchi",
-        "Wandering Student",
-        "Kintaro Oe",
-        "OVA",
-        "Cel Animation",
-        "A.P.P.P",
-        "Comedy",
-        "Animation",
-        "Sex comedy",
-        "Action fiction",
-        "Study",
-        "Biker",
-        "Active learner",
-        "Active learning",
-        "extreme",
-        "Educational",
-        "Golden",
-        "Boy"
-      ],
-      "item_url": "https://archive.org/details/golden-boy-sub-episode-001",
-      "thumbnail_url": "https://archive.org/services/img/golden-boy-sub-episode-001",
       "review_status": "needs-review"
     },
     {
@@ -14423,6 +14493,18 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "firemans_life",
+      "title": "Fireman's Life, A",
+      "year": "1933",
+      "creator": "",
+      "license_url": "http://creativecommons.org/licenses/publicdomain/",
+      "description": "May also be titled 'Hook & Ladder Hokum'. You can find more information regarding this film on its IMDb page .",
+      "subjects": "animation",
+      "item_url": "https://archive.org/details/firemans_life",
+      "thumbnail_url": "https://archive.org/services/img/firemans_life",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "xavier-renegade-angel-collection",
       "title": "Xavier: Renegade Angel Season 1-2 WEB-DL Rip's + DVD ISO's (X:RA Collection)",
       "year": "",
@@ -14493,6 +14575,26 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "dinosaur-train-season-1-complete",
+      "title": "TheFirstArchives: Dinosaur Train Complete Season 1",
+      "year": "2011",
+      "creator": "Sparky Animation/The Jim Henson Company/FableVision",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "description": "DISCLAIMER: So i MAJORLY fucked up the main debut archive, have no idea how to remove it, and i now have to reupload this series by season so i won't confuse viewers which episode of which season they're watching. cuz fuck my naming scheme, i didn't think it through in the first place yay! Main Description: Im sorta glad i managed to find full videos from a season of this show i thought would be lost to free viewership. Thus I Added All of season 3, the quality may be rough and there is noticabl",
+      "subjects": [
+        "Dinosaur Train",
+        "PBS Kids",
+        "Almost Full Series Archive",
+        "Series",
+        "Cartoon",
+        "Animated",
+        "TV"
+      ],
+      "item_url": "https://archive.org/details/dinosaur-train-season-1-complete",
+      "thumbnail_url": "https://archive.org/services/img/dinosaur-train-season-1-complete",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "aik_20250304",
       "title": "Aika zero OVAS 1, 2 y 3 full - japones subs español",
       "year": "",
@@ -14555,6 +14657,23 @@
       ],
       "item_url": "https://archive.org/details/LittleLambkins-1940",
       "thumbnail_url": "https://archive.org/services/img/LittleLambkins-1940",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "fela-pure-mitarashi-san-chi-no-jijou-the-animation-episode-1",
+      "title": "フェラピュア ~御手洗さん家の事情~ THE ANIMATION",
+      "year": "2014",
+      "creator": "",
+      "license_url": "",
+      "description": ".",
+      "subjects": [
+        "hentai",
+        "nsfw",
+        "anime",
+        "adult content"
+      ],
+      "item_url": "https://archive.org/details/fela-pure-mitarashi-san-chi-no-jijou-the-animation-episode-1",
+      "thumbnail_url": "https://archive.org/services/img/fela-pure-mitarashi-san-chi-no-jijou-the-animation-episode-1",
       "review_status": "needs-review"
     },
     {
@@ -14641,26 +14760,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "dinosaur-train-season-1-complete",
-      "title": "TheFirstArchives: Dinosaur Train Complete Season 1",
-      "year": "2011",
-      "creator": "Sparky Animation/The Jim Henson Company/FableVision",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "description": "DISCLAIMER: So i MAJORLY fucked up the main debut archive, have no idea how to remove it, and i now have to reupload this series by season so i won't confuse viewers which episode of which season they're watching. cuz fuck my naming scheme, i didn't think it through in the first place yay! Main Description: Im sorta glad i managed to find full videos from a season of this show i thought would be lost to free viewership. Thus I Added All of season 3, the quality may be rough and there is noticabl",
-      "subjects": [
-        "Dinosaur Train",
-        "PBS Kids",
-        "Almost Full Series Archive",
-        "Series",
-        "Cartoon",
-        "Animated",
-        "TV"
-      ],
-      "item_url": "https://archive.org/details/dinosaur-train-season-1-complete",
-      "thumbnail_url": "https://archive.org/services/img/dinosaur-train-season-1-complete",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "ogrady-complete-series",
       "title": "O'Grady (2004)+Online Flash Games",
       "year": "2004",
@@ -14677,23 +14776,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "fela-pure-mitarashi-san-chi-no-jijou-the-animation-episode-1",
-      "title": "フェラピュア ~御手洗さん家の事情~ THE ANIMATION",
-      "year": "2014",
-      "creator": "",
-      "license_url": "",
-      "description": ".",
-      "subjects": [
-        "hentai",
-        "nsfw",
-        "anime",
-        "adult content"
-      ],
-      "item_url": "https://archive.org/details/fela-pure-mitarashi-san-chi-no-jijou-the-animation-episode-1",
-      "thumbnail_url": "https://archive.org/services/img/fela-pure-mitarashi-san-chi-no-jijou-the-animation-episode-1",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "doug-cartoon-all-seasons",
       "title": "Doug Cartoon All Seasons",
       "year": "",
@@ -14703,6 +14785,28 @@
       "subjects": "Doug Cartoon All Seasons",
       "item_url": "https://archive.org/details/doug-cartoon-all-seasons",
       "thumbnail_url": "https://archive.org/services/img/doug-cartoon-all-seasons",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "dsclifford",
+      "title": "Clifford the Big Red Dog (from Discovery Education)",
+      "year": "2000",
+      "creator": "Scholastic / Mike Young Productions",
+      "license_url": "",
+      "description": "Clifford the Big Red Dog is an American/British educational animated children's television series, based upon Norman Bridwell's children's book series of the same name.[6] Produced by Scholastic Productions, it originally aired on PBS Kids from September 4, 2000, to February 25, 2003. The UK version (where it was dubbed with British voice actors replacing the original American soundtrack) originally aired on BBC Two on April 1, 2002.[7] John Ritter voiced Clifford in all episodes, though this wa",
+      "subjects": [
+        "clifford",
+        "pbs",
+        "pbs kids",
+        "2000",
+        "2003",
+        "cartoon",
+        "discovery education",
+        "usa",
+        "uk"
+      ],
+      "item_url": "https://archive.org/details/dsclifford",
+      "thumbnail_url": "https://archive.org/services/img/dsclifford",
       "review_status": "needs-review"
     },
     {
@@ -14828,28 +14932,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "dsclifford",
-      "title": "Clifford the Big Red Dog (from Discovery Education)",
-      "year": "2000",
-      "creator": "Scholastic / Mike Young Productions",
-      "license_url": "",
-      "description": "Clifford the Big Red Dog is an American/British educational animated children's television series, based upon Norman Bridwell's children's book series of the same name.[6] Produced by Scholastic Productions, it originally aired on PBS Kids from September 4, 2000, to February 25, 2003. The UK version (where it was dubbed with British voice actors replacing the original American soundtrack) originally aired on BBC Two on April 1, 2002.[7] John Ritter voiced Clifford in all episodes, though this wa",
-      "subjects": [
-        "clifford",
-        "pbs",
-        "pbs kids",
-        "2000",
-        "2003",
-        "cartoon",
-        "discovery education",
-        "usa",
-        "uk"
-      ],
-      "item_url": "https://archive.org/details/dsclifford",
-      "thumbnail_url": "https://archive.org/services/img/dsclifford",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "raggedyannandy1977hd",
       "title": "Raggedy Ann & Andy: A Musical Adventure 1977 35mm Ultra HD",
       "year": "1977",
@@ -14945,6 +15027,27 @@
       "subjects": "robotix movie 1985 show cartoon jem old show superman batman",
       "item_url": "https://archive.org/details/RobotixTheMovie1985",
       "thumbnail_url": "https://archive.org/services/img/RobotixTheMovie1985",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "final-fantasy-vii-advent-children_DVD-Rip",
+      "title": "Final Fantasy VII: Advent Children [DVD-RIP]",
+      "year": "2005",
+      "creator": "",
+      "license_url": "",
+      "description": "Final.Fantasy.VII.DVDRip.XviD-BiEN RELEASE DATE : 2005/09/11 THEATER DATE : 2004/09/01 DVD DATE : 2005/09/14 RESOLUTION : 608x336 RUNTIME : 01:40:01 VIDEO BITRATE : ~833 kb/s FRAME RATE : 23.976 AUDIO CODEC : VBR MP3 AUDIO BITRATE : ~130 kb/s MOVIE GENRE : Fantasy / Action / Adventure / Animation / Sci-Fi LANGUAGE : Japanese SUBTITLES : Japanese IMDB LINK : http://www.imdb.com/title/tt0385700/ USER RATING : 9.3/10 (536 votes) DIRECTED BY : Tetsuya Nomura Takeshi Nozue (co-director) PLOT : Two ye",
+      "subjects": [
+        "Final Fantasy VII: Advent Children",
+        "anime",
+        "DVD",
+        "Animation",
+        "japanese",
+        "FFVII",
+        "Square-Enix",
+        "Tetsuya Nomura"
+      ],
+      "item_url": "https://archive.org/details/final-fantasy-vii-advent-children_DVD-Rip",
+      "thumbnail_url": "https://archive.org/services/img/final-fantasy-vii-advent-children_DVD-Rip",
       "review_status": "needs-review"
     },
     {
@@ -15086,24 +15189,24 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "final-fantasy-vii-advent-children_DVD-Rip",
-      "title": "Final Fantasy VII: Advent Children [DVD-RIP]",
-      "year": "2005",
-      "creator": "",
+      "identifier": "family-guy-lois-griffins-sexy-scenes-mister-act",
+      "title": "[Family Guy] Lois Griffin's Sexy Scenes (Mister Act) [feat. Bonnie Swanson]",
+      "year": "",
+      "creator": "20th Television",
       "license_url": "",
-      "description": "Final.Fantasy.VII.DVDRip.XviD-BiEN RELEASE DATE : 2005/09/11 THEATER DATE : 2004/09/01 DVD DATE : 2005/09/14 RESOLUTION : 608x336 RUNTIME : 01:40:01 VIDEO BITRATE : ~833 kb/s FRAME RATE : 23.976 AUDIO CODEC : VBR MP3 AUDIO BITRATE : ~130 kb/s MOVIE GENRE : Fantasy / Action / Adventure / Animation / Sci-Fi LANGUAGE : Japanese SUBTITLES : Japanese IMDB LINK : http://www.imdb.com/title/tt0385700/ USER RATING : 9.3/10 (536 votes) DIRECTED BY : Tetsuya Nomura Takeshi Nozue (co-director) PLOT : Two ye",
+      "description": "REEDSTER LEFTOVER - Don't you dare compare Lois to Madonna. Especially after what happened at the Grammys earlier this year. It's been a long time since my last 'Family Guy' scene compilation. Time to finally return to Quahog to see the Griffin mom herself, Lois, in her muscular glory. Also, be warned about some uncomfortable stuff ahead. After all, the story to this season 20 episode is about Stewie having weird fantasies about Lois that he shouldn't have considering his age. It's basically 'St",
       "subjects": [
-        "Final Fantasy VII: Advent Children",
-        "anime",
-        "DVD",
-        "Animation",
-        "japanese",
-        "FFVII",
-        "Square-Enix",
-        "Tetsuya Nomura"
+        "20th Television Animation",
+        "Fuzzy Door Productions",
+        "20th Television",
+        "Family Guy",
+        "Female Scenes",
+        "Muscular",
+        "Lois Griffin",
+        "Bonnie Swanson"
       ],
-      "item_url": "https://archive.org/details/final-fantasy-vii-advent-children_DVD-Rip",
-      "thumbnail_url": "https://archive.org/services/img/final-fantasy-vii-advent-children_DVD-Rip",
+      "item_url": "https://archive.org/details/family-guy-lois-griffins-sexy-scenes-mister-act",
+      "thumbnail_url": "https://archive.org/services/img/family-guy-lois-griffins-sexy-scenes-mister-act",
       "review_status": "needs-review"
     },
     {
@@ -15127,138 +15230,6 @@
       ],
       "item_url": "https://archive.org/details/img-2210",
       "thumbnail_url": "https://archive.org/services/img/img-2210",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "la-pesadilla-de-clara",
-      "title": "La pesadilla de Clara +plus",
-      "year": "2024",
-      "creator": "CAT Animations studio",
-      "license_url": "",
-      "description": "======Reddit Metadata====== Title: La pesadilla de Clara +plus Reddit ID: 199vld4 Text: drive.google.com Open",
-      "subjects": [
-        "CAT Animations studio",
-        "el gato negro",
-        "Commercial-Low3084",
-        "u/Commercial-Low3084",
-        "Nairod",
-        "Nairod103098",
-        "Clara",
-        "Clara (Nairod)",
-        "Joana",
-        "Joana (Nairod)",
-        "R18",
-        "R-18",
-        "18+",
-        "NSFW",
-        "Animation",
-        "La pesadilla de Clara",
-        "La pesadilla de Clara +plus",
-        "La pesadilla de Clara +",
-        "La pesadilla de Clara plus",
-        "ENF",
-        "Embarrassed Nude Female",
-        "Embarrassed Naked Female",
-        "Nudity",
-        "Nude",
-        "Shame",
-        "Humiliation",
-        "Public Nudity",
-        "Exposed",
-        "Exposure",
-        "Public Exposure",
-        "Public Humiliation",
-        "Boobs",
-        "Breasts",
-        "Tits",
-        "Pussy",
-        "Vagina",
-        "Ass",
-        "Butt",
-        "Cat"
-      ],
-      "item_url": "https://archive.org/details/la-pesadilla-de-clara",
-      "thumbnail_url": "https://archive.org/services/img/la-pesadilla-de-clara",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "TheCameramansRevenge",
-      "title": "The Cameraman's Revenge",
-      "year": "",
-      "creator": "",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
-      "description": "A stop motion animation in which Ladislas Starevich, the producer, animates real beetles and other insects. 1911",
-      "subjects": [
-        "animation",
-        "stop-motion",
-        "insects"
-      ],
-      "item_url": "https://archive.org/details/TheCameramansRevenge",
-      "thumbnail_url": "https://archive.org/services/img/TheCameramansRevenge",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "family-guy-lois-griffins-sexy-scenes-mister-act",
-      "title": "[Family Guy] Lois Griffin's Sexy Scenes (Mister Act) [feat. Bonnie Swanson]",
-      "year": "",
-      "creator": "20th Television",
-      "license_url": "",
-      "description": "REEDSTER LEFTOVER - Don't you dare compare Lois to Madonna. Especially after what happened at the Grammys earlier this year. It's been a long time since my last 'Family Guy' scene compilation. Time to finally return to Quahog to see the Griffin mom herself, Lois, in her muscular glory. Also, be warned about some uncomfortable stuff ahead. After all, the story to this season 20 episode is about Stewie having weird fantasies about Lois that he shouldn't have considering his age. It's basically 'St",
-      "subjects": [
-        "20th Television Animation",
-        "Fuzzy Door Productions",
-        "20th Television",
-        "Family Guy",
-        "Female Scenes",
-        "Muscular",
-        "Lois Griffin",
-        "Bonnie Swanson"
-      ],
-      "item_url": "https://archive.org/details/family-guy-lois-griffins-sexy-scenes-mister-act",
-      "thumbnail_url": "https://archive.org/services/img/family-guy-lois-griffins-sexy-scenes-mister-act",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "LesOeufsDePaques",
-      "title": "Les Oeufs de Paques",
-      "year": "1907",
-      "creator": "Segundo de Chomón",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
-      "description": "Easter Eggs by Segundo de Chomón",
-      "subjects": [
-        "Public Domain",
-        "Gen X",
-        "Silent Movie",
-        "Short Film",
-        "Segundo de Chomón",
-        "Julienne Mathieu",
-        "Fantasy",
-        "Stop Motion Animation",
-        "Hand-Colour"
-      ],
-      "item_url": "https://archive.org/details/LesOeufsDePaques",
-      "thumbnail_url": "https://archive.org/services/img/LesOeufsDePaques",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "LesBlaguesDeToto",
-      "title": "Les blagues de Toto (Toto Trouble in French)",
-      "year": "",
-      "creator": "Gaumont Animation",
-      "license_url": "",
-      "description": "The mp4s are the originals. Episodes 28 and 31 are missing from 6play, so I have those episodes included from Télé-Québec's website.",
-      "subjects": [
-        "Les blagues de Toto",
-        "Toto Trouble",
-        "Gaumont Animation",
-        "Gaumont-Alphanim",
-        "dessin animé",
-        "cartoon",
-        "M6",
-        "Télé-Québec"
-      ],
-      "item_url": "https://archive.org/details/LesBlaguesDeToto",
-      "thumbnail_url": "https://archive.org/services/img/LesBlaguesDeToto",
       "review_status": "needs-review"
     },
     {
@@ -15330,15 +15301,114 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "firemans_life",
-      "title": "Fireman's Life, A",
-      "year": "1933",
+      "identifier": "la-pesadilla-de-clara",
+      "title": "La pesadilla de Clara +plus",
+      "year": "2024",
+      "creator": "CAT Animations studio",
+      "license_url": "",
+      "description": "======Reddit Metadata====== Title: La pesadilla de Clara +plus Reddit ID: 199vld4 Text: drive.google.com Open",
+      "subjects": [
+        "CAT Animations studio",
+        "el gato negro",
+        "Commercial-Low3084",
+        "u/Commercial-Low3084",
+        "Nairod",
+        "Nairod103098",
+        "Clara",
+        "Clara (Nairod)",
+        "Joana",
+        "Joana (Nairod)",
+        "R18",
+        "R-18",
+        "18+",
+        "NSFW",
+        "Animation",
+        "La pesadilla de Clara",
+        "La pesadilla de Clara +plus",
+        "La pesadilla de Clara +",
+        "La pesadilla de Clara plus",
+        "ENF",
+        "Embarrassed Nude Female",
+        "Embarrassed Naked Female",
+        "Nudity",
+        "Nude",
+        "Shame",
+        "Humiliation",
+        "Public Nudity",
+        "Exposed",
+        "Exposure",
+        "Public Exposure",
+        "Public Humiliation",
+        "Boobs",
+        "Breasts",
+        "Tits",
+        "Pussy",
+        "Vagina",
+        "Ass",
+        "Butt",
+        "Cat"
+      ],
+      "item_url": "https://archive.org/details/la-pesadilla-de-clara",
+      "thumbnail_url": "https://archive.org/services/img/la-pesadilla-de-clara",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "TheCameramansRevenge",
+      "title": "The Cameraman's Revenge",
+      "year": "",
       "creator": "",
-      "license_url": "http://creativecommons.org/licenses/publicdomain/",
-      "description": "May also be titled 'Hook & Ladder Hokum'. You can find more information regarding this film on its IMDb page .",
-      "subjects": "animation",
-      "item_url": "https://archive.org/details/firemans_life",
-      "thumbnail_url": "https://archive.org/services/img/firemans_life",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "A stop motion animation in which Ladislas Starevich, the producer, animates real beetles and other insects. 1911",
+      "subjects": [
+        "animation",
+        "stop-motion",
+        "insects"
+      ],
+      "item_url": "https://archive.org/details/TheCameramansRevenge",
+      "thumbnail_url": "https://archive.org/services/img/TheCameramansRevenge",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "LesOeufsDePaques",
+      "title": "Les Oeufs de Paques",
+      "year": "1907",
+      "creator": "Segundo de Chomón",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "Easter Eggs by Segundo de Chomón",
+      "subjects": [
+        "Public Domain",
+        "Gen X",
+        "Silent Movie",
+        "Short Film",
+        "Segundo de Chomón",
+        "Julienne Mathieu",
+        "Fantasy",
+        "Stop Motion Animation",
+        "Hand-Colour"
+      ],
+      "item_url": "https://archive.org/details/LesOeufsDePaques",
+      "thumbnail_url": "https://archive.org/services/img/LesOeufsDePaques",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "LesBlaguesDeToto",
+      "title": "Les blagues de Toto (Toto Trouble in French)",
+      "year": "",
+      "creator": "Gaumont Animation",
+      "license_url": "",
+      "description": "The mp4s are the originals. Episodes 28 and 31 are missing from 6play, so I have those episodes included from Télé-Québec's website.",
+      "subjects": [
+        "Les blagues de Toto",
+        "Toto Trouble",
+        "Gaumont Animation",
+        "Gaumont-Alphanim",
+        "dessin animé",
+        "cartoon",
+        "M6",
+        "Télé-Québec"
+      ],
+      "item_url": "https://archive.org/details/LesBlaguesDeToto",
+      "thumbnail_url": "https://archive.org/services/img/LesBlaguesDeToto",
       "review_status": "needs-review"
     },
     {
@@ -15752,28 +15822,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "disney-channel-1996-vhs",
-      "title": "Disney Channel 1996 (VHS)",
-      "year": "1996",
-      "creator": "Disney",
-      "license_url": "",
-      "description": "Disney Channel (1996) (VHS). this is purely for preservational, educational, research, criticism, entertainment, and commentative purposes. vhs tapes degrade and mold over time, risking the loss of the footage forever. The Hunchback of Notre Dame Bear in the Big Blue House PB&J Otter copyright Walt Disney Pictures all rights reserved ' [T]he fair use of a copyrighted work is not an infringement of copyright. Fair use gives users the right to use copyrighted material without permission under cert",
-      "subjects": [
-        "animation",
-        "animated",
-        "vhs",
-        "retro",
-        "disney",
-        "90s",
-        "the hunchback of notre dame",
-        "bear in the big blue house",
-        "PB&J Otter"
-      ],
-      "item_url": "https://archive.org/details/disney-channel-1996-vhs",
-      "thumbnail_url": "https://archive.org/services/img/disney-channel-1996-vhs",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "TipTopsi1934",
       "title": "Tip-Tops in Peppyland, The",
       "year": "1934",
@@ -16069,6 +16117,30 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "digimon-adventure-1999-disney-xd-asian-english-dub",
+      "title": "Digimon Adventure (1999) (Disney XD - Asian-English dub)",
+      "year": "1999",
+      "creator": "Toei Animation",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "In Tokyo, a creature hatches from an egg that emerges from a computer screen in the home of Taichi Yagami and his younger sister Hikari Yagami. Upon being cared for by the children, it transforms into a dinosaur-like creature that begins wandering the streets of the city. A second egg appears in the sky over Tokyo, from which a bird-like creature emerges. Taichi, Hikari, and several other children witness the two creatures fight; with Taichi and Hikari's encouragement, the dinosaur emerges victo",
+      "subjects": [
+        "digimon",
+        "digital monsters",
+        "disney xd",
+        "digimon adventure",
+        "toei animation",
+        "anime",
+        "asian-english dub",
+        "english dub",
+        "lost dubs",
+        "digimon anime",
+        "lost media"
+      ],
+      "item_url": "https://archive.org/details/digimon-adventure-1999-disney-xd-asian-english-dub",
+      "thumbnail_url": "https://archive.org/services/img/digimon-adventure-1999-disney-xd-asian-english-dub",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "vhs-tape-wgn-wb-sunday-night-event-4-episodes-of-batman-beyond",
       "title": "VHS Tape - WGN - WB Sunday Night Event - 4 Episodes of Batman Beyond",
       "year": "1999",
@@ -16258,30 +16330,6 @@
       ],
       "item_url": "https://archive.org/details/01TheEnd",
       "thumbnail_url": "https://archive.org/services/img/01TheEnd",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "digimon-adventure-1999-disney-xd-asian-english-dub",
-      "title": "Digimon Adventure (1999) (Disney XD - Asian-English dub)",
-      "year": "1999",
-      "creator": "Toei Animation",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
-      "description": "In Tokyo, a creature hatches from an egg that emerges from a computer screen in the home of Taichi Yagami and his younger sister Hikari Yagami. Upon being cared for by the children, it transforms into a dinosaur-like creature that begins wandering the streets of the city. A second egg appears in the sky over Tokyo, from which a bird-like creature emerges. Taichi, Hikari, and several other children witness the two creatures fight; with Taichi and Hikari's encouragement, the dinosaur emerges victo",
-      "subjects": [
-        "digimon",
-        "digital monsters",
-        "disney xd",
-        "digimon adventure",
-        "toei animation",
-        "anime",
-        "asian-english dub",
-        "english dub",
-        "lost dubs",
-        "digimon anime",
-        "lost media"
-      ],
-      "item_url": "https://archive.org/details/digimon-adventure-1999-disney-xd-asian-english-dub",
-      "thumbnail_url": "https://archive.org/services/img/digimon-adventure-1999-disney-xd-asian-english-dub",
       "review_status": "needs-review"
     },
     {
@@ -17566,6 +17614,31 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "the-maxx-1996-vhs",
+      "title": "The Maxx [1996 VHS]",
+      "year": "1996",
+      "creator": "MTV Networks",
+      "license_url": "",
+      "description": "A Viacom/MTV home release of the animated series 'The Maxx' from 1996.",
+      "subjects": [
+        "vhs",
+        "90s",
+        "1996",
+        "mtv",
+        "the maxx",
+        "maxx",
+        "cartoon",
+        "animated",
+        "animation",
+        "adult",
+        "grey",
+        "archive"
+      ],
+      "item_url": "https://archive.org/details/the-maxx-1996-vhs",
+      "thumbnail_url": "https://archive.org/services/img/the-maxx-1996-vhs",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "the-beatles-cartoon_2023",
       "title": "The Beatles Cartoon 1965",
       "year": "1965",
@@ -17596,31 +17669,6 @@
       ],
       "item_url": "https://archive.org/details/full-vhs-teenage-mutant-ninja-turtles-super-rocksteady-and-mighty-bebop-family-h",
       "thumbnail_url": "https://archive.org/services/img/full-vhs-teenage-mutant-ninja-turtles-super-rocksteady-and-mighty-bebop-family-h",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "the-maxx-1996-vhs",
-      "title": "The Maxx [1996 VHS]",
-      "year": "1996",
-      "creator": "MTV Networks",
-      "license_url": "",
-      "description": "A Viacom/MTV home release of the animated series 'The Maxx' from 1996.",
-      "subjects": [
-        "vhs",
-        "90s",
-        "1996",
-        "mtv",
-        "the maxx",
-        "maxx",
-        "cartoon",
-        "animated",
-        "animation",
-        "adult",
-        "grey",
-        "archive"
-      ],
-      "item_url": "https://archive.org/details/the-maxx-1996-vhs",
-      "thumbnail_url": "https://archive.org/services/img/the-maxx-1996-vhs",
       "review_status": "needs-review"
     },
     {
@@ -17744,6 +17792,22 @@
       ],
       "item_url": "https://archive.org/details/quack-pack-full-series",
       "thumbnail_url": "https://archive.org/services/img/quack-pack-full-series",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "dragonhunters",
+      "title": "Dragon Hunters",
+      "year": "",
+      "creator": "",
+      "license_url": "",
+      "description": "_",
+      "subjects": [
+        "dragons",
+        "animation",
+        "maybe france"
+      ],
+      "item_url": "https://archive.org/details/dragonhunters",
+      "thumbnail_url": "https://archive.org/services/img/dragonhunters",
       "review_status": "needs-review"
     },
     {
@@ -17960,19 +18024,20 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "dragonhunters",
-      "title": "Dragon Hunters",
-      "year": "",
-      "creator": "",
-      "license_url": "",
-      "description": "_",
+      "identifier": "full-vhs-teenage-mutant-ninja-turtles-case-of-the-killer-pizzas-family-home-entertainment-1990-vhs",
+      "title": "FULL VHS: Teenage Mutant Ninja Turtles - Case of the Killer Pizzas [Family Home Entertainment] (1990 VHS)",
+      "year": "1990",
+      "creator": "Family Home Entertainment",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "description": "Distributor: Family Home Entertainment [International Video Entertainment] | Tape print date: 16th week of 1990",
       "subjects": [
-        "dragons",
-        "animation",
-        "maybe france"
+        "vhs",
+        "full",
+        "tmnt",
+        "cartoon"
       ],
-      "item_url": "https://archive.org/details/dragonhunters",
-      "thumbnail_url": "https://archive.org/services/img/dragonhunters",
+      "item_url": "https://archive.org/details/full-vhs-teenage-mutant-ninja-turtles-case-of-the-killer-pizzas-family-home-entertainment-1990-vhs",
+      "thumbnail_url": "https://archive.org/services/img/full-vhs-teenage-mutant-ninja-turtles-case-of-the-killer-pizzas-family-home-entertainment-1990-vhs",
       "review_status": "needs-review"
     },
     {
@@ -17989,6 +18054,24 @@
       ],
       "item_url": "https://archive.org/details/the-mr-peabody-and-sherman-show-full-series",
       "thumbnail_url": "https://archive.org/services/img/the-mr-peabody-and-sherman-show-full-series",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "digimon-adventure-espanol-latino-etc-tv-rip-2017",
+      "title": "Digimon Adventure Español Latino (ETC TV Rip)",
+      "year": "2017",
+      "creator": "Digicore Argentina",
+      "license_url": "",
+      "description": "Digimon Digital Monsters, la serie centra su historia en siete niños, los cuales asisten a un campamento de verano, son arrastrados por un ola enorme, y transportados a un mundo digital donde habitan los Digimons unas monstros con poderes. Los niños elegidos junto con sus compañeros digimos tendrán que sobrepasar grandes dificultades para sobrevivir y salvar al Digimundo. Saga de Devimon Capitulo 01 -La isla de las aventuras Capitulo 02 -Greymon Capitulo 03 -Garurumon Capitulo 04 -Birdramon Capi",
+      "subjects": [
+        "Digimon",
+        "Digimon Adventure",
+        "Anime",
+        "Toei Animation",
+        "ETC TV"
+      ],
+      "item_url": "https://archive.org/details/digimon-adventure-espanol-latino-etc-tv-rip-2017",
+      "thumbnail_url": "https://archive.org/services/img/digimon-adventure-espanol-latino-etc-tv-rip-2017",
       "review_status": "needs-review"
     },
     {
@@ -18034,24 +18117,6 @@
       ],
       "item_url": "https://archive.org/details/2025-09-19-00-33-57-1",
       "thumbnail_url": "https://archive.org/services/img/2025-09-19-00-33-57-1",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "digimon-adventure-espanol-latino-etc-tv-rip-2017",
-      "title": "Digimon Adventure Español Latino (ETC TV Rip)",
-      "year": "2017",
-      "creator": "Digicore Argentina",
-      "license_url": "",
-      "description": "Digimon Digital Monsters, la serie centra su historia en siete niños, los cuales asisten a un campamento de verano, son arrastrados por un ola enorme, y transportados a un mundo digital donde habitan los Digimons unas monstros con poderes. Los niños elegidos junto con sus compañeros digimos tendrán que sobrepasar grandes dificultades para sobrevivir y salvar al Digimundo. Saga de Devimon Capitulo 01 -La isla de las aventuras Capitulo 02 -Greymon Capitulo 03 -Garurumon Capitulo 04 -Birdramon Capi",
-      "subjects": [
-        "Digimon",
-        "Digimon Adventure",
-        "Anime",
-        "Toei Animation",
-        "ETC TV"
-      ],
-      "item_url": "https://archive.org/details/digimon-adventure-espanol-latino-etc-tv-rip-2017",
-      "thumbnail_url": "https://archive.org/services/img/digimon-adventure-espanol-latino-etc-tv-rip-2017",
       "review_status": "needs-review"
     },
     {
@@ -18920,87 +18985,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "nickelodeon-and-cartoon-network-vhs-2003",
-      "title": "Nickelodeon And Cartoon Network VHS 2003",
-      "year": "",
-      "creator": "",
-      "license_url": "",
-      "description": "Fairly Oddparents Sabrina The Teenage Witch Pokemon Season 1",
-      "subjects": [
-        "Nickelodeon",
-        "Cartoon Network",
-        "2003"
-      ],
-      "item_url": "https://archive.org/details/nickelodeon-and-cartoon-network-vhs-2003",
-      "thumbnail_url": "https://archive.org/services/img/nickelodeon-and-cartoon-network-vhs-2003",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "Roundand1939",
-      "title": "Round and Round (Widgets)",
-      "year": "1939",
-      "creator": "Handy (Jam) Organization",
-      "license_url": "http://creativecommons.org/licenses/publicdomain/",
-      "description": "Highly simplified explanation of free-enterprise economics that fails to mention the idea of profit.",
-      "subjects": [
-        "Economics",
-        "Animation: Stop-motion",
-        "Animation: Puppet"
-      ],
-      "item_url": "https://archive.org/details/Roundand1939",
-      "thumbnail_url": "https://archive.org/services/img/Roundand1939",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "down-and-dirty-duck",
-      "title": "Down And Dirty Duck (18+) (1974) (WARNING: ADULT CONTENT!)",
-      "year": "1974",
-      "creator": "Murakami Wolf Films",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
-      "description": "Down and Dirty Duck, promoted under the abbreviated title Dirty Duck, is a 1974 American adult animated comedy film written and directed by Charles Swenson and starring Mark Volman and Howard Kaylan (Flo & Eddie) as the voices of a strait-laced, low-level white-collar worker named Willard and an unnamed duck, among other characters. The plot consists of a series of often abstract sequences, including plot material created by stars Kaylan, Volman, Robert Ridgely, and, according to the film's endi",
-      "subjects": [
-        "Down and Dirty Duck",
-        "full movie",
-        "18+",
-        "adult cartoons",
-        "1974",
-        "animation",
-        "Dirty Duck",
-        "cartoons"
-      ],
-      "item_url": "https://archive.org/details/down-and-dirty-duck",
-      "thumbnail_url": "https://archive.org/services/img/down-and-dirty-duck",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "GirlPrisonLesbianKissingNinaAndAmandaTongueKissYuriAnimation",
-      "title": "Girl ❁ Prison Lesbian Kissing - Nina And Amanda Tongue Kiss - Yuri Animation",
-      "year": "",
-      "creator": "",
-      "license_url": "",
-      "description": "Girl ❁ Prison Lesbian Kissing - Nina And Amanda Tongue Kiss - Yuri Animation",
-      "subjects": "Girl ❁ Prison Lesbian Kissing - Nina And Amanda Tongue Kiss - Yuri Animation",
-      "item_url": "https://archive.org/details/GirlPrisonLesbianKissingNinaAndAmandaTongueKissYuriAnimation",
-      "thumbnail_url": "https://archive.org/services/img/GirlPrisonLesbianKissingNinaAndAmandaTongueKissYuriAnimation",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "Aluminum1956_2",
-      "title": "Aluminum on the March (Part II)",
-      "year": "1956",
-      "creator": "Handy (Jam) Organization",
-      "license_url": "http://creativecommons.org/licenses/publicdomain/",
-      "description": "How aluminum contributes to everyday living and national defense: appliances, packaging, airplanes, etc. With great stop-motion animation and excellent imagery of aluminum-enabled Fifties America.",
-      "subjects": [
-        "Metals: Aluminum",
-        "Animation: Stop-motion",
-        "Design: Industrial"
-      ],
-      "item_url": "https://archive.org/details/Aluminum1956_2",
-      "thumbnail_url": "https://archive.org/services/img/Aluminum1956_2",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "ep7_20200923",
       "title": "Porno Corner - Episode Seven",
       "year": "2016",
@@ -19095,6 +19079,106 @@
       ],
       "item_url": "https://archive.org/details/ep7_20200923",
       "thumbnail_url": "https://archive.org/services/img/ep7_20200923",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "nickelodeon-and-cartoon-network-vhs-2003",
+      "title": "Nickelodeon And Cartoon Network VHS 2003",
+      "year": "",
+      "creator": "",
+      "license_url": "",
+      "description": "Fairly Oddparents Sabrina The Teenage Witch Pokemon Season 1",
+      "subjects": [
+        "Nickelodeon",
+        "Cartoon Network",
+        "2003"
+      ],
+      "item_url": "https://archive.org/details/nickelodeon-and-cartoon-network-vhs-2003",
+      "thumbnail_url": "https://archive.org/services/img/nickelodeon-and-cartoon-network-vhs-2003",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "down-and-dirty-duck",
+      "title": "Down And Dirty Duck (18+) (1974) (WARNING: ADULT CONTENT!)",
+      "year": "1974",
+      "creator": "Murakami Wolf Films",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "Down and Dirty Duck, promoted under the abbreviated title Dirty Duck, is a 1974 American adult animated comedy film written and directed by Charles Swenson and starring Mark Volman and Howard Kaylan (Flo & Eddie) as the voices of a strait-laced, low-level white-collar worker named Willard and an unnamed duck, among other characters. The plot consists of a series of often abstract sequences, including plot material created by stars Kaylan, Volman, Robert Ridgely, and, according to the film's endi",
+      "subjects": [
+        "Down and Dirty Duck",
+        "full movie",
+        "18+",
+        "adult cartoons",
+        "1974",
+        "animation",
+        "Dirty Duck",
+        "cartoons"
+      ],
+      "item_url": "https://archive.org/details/down-and-dirty-duck",
+      "thumbnail_url": "https://archive.org/services/img/down-and-dirty-duck",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "Roundand1939",
+      "title": "Round and Round (Widgets)",
+      "year": "1939",
+      "creator": "Handy (Jam) Organization",
+      "license_url": "http://creativecommons.org/licenses/publicdomain/",
+      "description": "Highly simplified explanation of free-enterprise economics that fails to mention the idea of profit.",
+      "subjects": [
+        "Economics",
+        "Animation: Stop-motion",
+        "Animation: Puppet"
+      ],
+      "item_url": "https://archive.org/details/Roundand1939",
+      "thumbnail_url": "https://archive.org/services/img/Roundand1939",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "digimon-movie-collection-1-4-1999-2001-asian-english-dub",
+      "title": "Digimon Movie Collection 1-4 (1999-2001, Asian-English dub)",
+      "year": "1999",
+      "creator": "Toei Animation",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "description": "A complete collection of 4 Digimon Adventure movies dubbed in Asian-English and fully uncut including: Digimon Adventure (1999) Our War Game! (2000) Hurricane Touchdown!! The Golden Digimentals (2000) Revenge of Diaboromon (2001)",
+      "subjects": [
+        "digimon",
+        "digimon anime",
+        "anime",
+        "digimon adventure",
+        "digimon adventure zero two",
+        "toei animation"
+      ],
+      "item_url": "https://archive.org/details/digimon-movie-collection-1-4-1999-2001-asian-english-dub",
+      "thumbnail_url": "https://archive.org/services/img/digimon-movie-collection-1-4-1999-2001-asian-english-dub",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "GirlPrisonLesbianKissingNinaAndAmandaTongueKissYuriAnimation",
+      "title": "Girl ❁ Prison Lesbian Kissing - Nina And Amanda Tongue Kiss - Yuri Animation",
+      "year": "",
+      "creator": "",
+      "license_url": "",
+      "description": "Girl ❁ Prison Lesbian Kissing - Nina And Amanda Tongue Kiss - Yuri Animation",
+      "subjects": "Girl ❁ Prison Lesbian Kissing - Nina And Amanda Tongue Kiss - Yuri Animation",
+      "item_url": "https://archive.org/details/GirlPrisonLesbianKissingNinaAndAmandaTongueKissYuriAnimation",
+      "thumbnail_url": "https://archive.org/services/img/GirlPrisonLesbianKissingNinaAndAmandaTongueKissYuriAnimation",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "Aluminum1956_2",
+      "title": "Aluminum on the March (Part II)",
+      "year": "1956",
+      "creator": "Handy (Jam) Organization",
+      "license_url": "http://creativecommons.org/licenses/publicdomain/",
+      "description": "How aluminum contributes to everyday living and national defense: appliances, packaging, airplanes, etc. With great stop-motion animation and excellent imagery of aluminum-enabled Fifties America.",
+      "subjects": [
+        "Metals: Aluminum",
+        "Animation: Stop-motion",
+        "Design: Industrial"
+      ],
+      "item_url": "https://archive.org/details/Aluminum1956_2",
+      "thumbnail_url": "https://archive.org/services/img/Aluminum1956_2",
       "review_status": "needs-review"
     },
     {
@@ -19279,6 +19363,40 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "golden-boy-episode-5-english-dub",
+      "title": "Golden Boy Episode 5 [ English Dub]",
+      "year": "1996",
+      "creator": "Tatsuya Egawa",
+      "license_url": "",
+      "description": "Here is the 5th episode of the anime Golden Boy created by Tatsuya Egawa. * Dubbed in English*",
+      "subjects": [
+        "Anime",
+        "Golden Boy",
+        "Tatsuya Egawa",
+        "Ecchi",
+        "Wandering Student",
+        "Kintaro Oe",
+        "OVA",
+        "Cel Animation",
+        "A.P.P.P",
+        "Comedy",
+        "Animation",
+        "Sex comedy",
+        "Action fiction",
+        "Study",
+        "Biker",
+        "Active learner",
+        "Active learning",
+        "extreme",
+        "Educational",
+        "Golden",
+        "Boy"
+      ],
+      "item_url": "https://archive.org/details/golden-boy-episode-5-english-dub",
+      "thumbnail_url": "https://archive.org/services/img/golden-boy-episode-5-english-dub",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "shinchandutchdub2003",
       "title": "Shin Chan (Dutch Dub, 2003)",
       "year": "2003",
@@ -19371,40 +19489,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "golden-boy-episode-5-english-dub",
-      "title": "Golden Boy Episode 5 [ English Dub]",
-      "year": "1996",
-      "creator": "Tatsuya Egawa",
-      "license_url": "",
-      "description": "Here is the 5th episode of the anime Golden Boy created by Tatsuya Egawa. * Dubbed in English*",
-      "subjects": [
-        "Anime",
-        "Golden Boy",
-        "Tatsuya Egawa",
-        "Ecchi",
-        "Wandering Student",
-        "Kintaro Oe",
-        "OVA",
-        "Cel Animation",
-        "A.P.P.P",
-        "Comedy",
-        "Animation",
-        "Sex comedy",
-        "Action fiction",
-        "Study",
-        "Biker",
-        "Active learner",
-        "Active learning",
-        "extreme",
-        "Educational",
-        "Golden",
-        "Boy"
-      ],
-      "item_url": "https://archive.org/details/golden-boy-episode-5-english-dub",
-      "thumbnail_url": "https://archive.org/services/img/golden-boy-episode-5-english-dub",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "yt-WhatACartoon",
       "title": "YouTube Account - What a Cartoon!",
       "year": "",
@@ -19424,25 +19508,6 @@
       ],
       "item_url": "https://archive.org/details/yt-WhatACartoon",
       "thumbnail_url": "https://archive.org/services/img/yt-WhatACartoon",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "digimon-movie-collection-1-4-1999-2001-asian-english-dub",
-      "title": "Digimon Movie Collection 1-4 (1999-2001, Asian-English dub)",
-      "year": "1999",
-      "creator": "Toei Animation",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "description": "A complete collection of 4 Digimon Adventure movies dubbed in Asian-English and fully uncut including: Digimon Adventure (1999) Our War Game! (2000) Hurricane Touchdown!! The Golden Digimentals (2000) Revenge of Diaboromon (2001)",
-      "subjects": [
-        "digimon",
-        "digimon anime",
-        "anime",
-        "digimon adventure",
-        "digimon adventure zero two",
-        "toei animation"
-      ],
-      "item_url": "https://archive.org/details/digimon-movie-collection-1-4-1999-2001-asian-english-dub",
-      "thumbnail_url": "https://archive.org/services/img/digimon-movie-collection-1-4-1999-2001-asian-english-dub",
       "review_status": "needs-review"
     },
     {
@@ -19768,6 +19833,21 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "geronimo-stilton-full-cartoon-series",
+      "title": "Geronimo Stilton - Full Series",
+      "year": "",
+      "creator": "Elisabetta Dami",
+      "license_url": "",
+      "description": "With the help of brainy and adventurous sidekicks, New Mouse City's favorite journalist investigates mysteries that take him around the world.",
+      "subjects": [
+        "cartoon",
+        "Geronimo Stilton"
+      ],
+      "item_url": "https://archive.org/details/geronimo-stilton-full-cartoon-series",
+      "thumbnail_url": "https://archive.org/services/img/geronimo-stilton-full-cartoon-series",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "18FaceOfFury",
       "title": "Street Fighter: The Animated Series 1-26",
       "year": "",
@@ -19789,6 +19869,23 @@
       ],
       "item_url": "https://archive.org/details/18FaceOfFury",
       "thumbnail_url": "https://archive.org/services/img/18FaceOfFury",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "invaderzimvol3",
+      "title": "Invader Zim Vol 3 DVD",
+      "year": "",
+      "creator": "Jhonen Vasquez",
+      "license_url": "",
+      "description": "Invader Zim Volume 3 DVD Horrible Holyday Cheer",
+      "subjects": [
+        "Invader Zim",
+        "DVD",
+        "Nickelodeon",
+        "Cartoon"
+      ],
+      "item_url": "https://archive.org/details/invaderzimvol3",
+      "thumbnail_url": "https://archive.org/services/img/invaderzimvol3",
       "review_status": "needs-review"
     },
     {
@@ -19822,6 +19919,27 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "cybersix-dubs",
+      "title": "Cybersix Dubs (Eng, Fr, Jp, Pl, Esp)",
+      "year": "1999",
+      "creator": "TMS",
+      "license_url": "",
+      "description": "Found this in a mega link I stumbled across. Couldn't find a lot of these anywhere else to my knowledge. https://mega.nz/folder/ZoBnwbRR#JzGU-MNDWjiAgAXPFNsCYA",
+      "subjects": [
+        "cybersix",
+        "carlos megila",
+        "anime",
+        "cartoon",
+        "dub",
+        "rare",
+        "tms",
+        "teletoon"
+      ],
+      "item_url": "https://archive.org/details/cybersix-dubs",
+      "thumbnail_url": "https://archive.org/services/img/cybersix-dubs",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "belle_20220618",
       "title": "Belle",
       "year": "",
@@ -19831,23 +19949,6 @@
       "subjects": "Anime Movies Music Animation",
       "item_url": "https://archive.org/details/belle_20220618",
       "thumbnail_url": "https://archive.org/services/img/belle_20220618",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "invaderzimvol3",
-      "title": "Invader Zim Vol 3 DVD",
-      "year": "",
-      "creator": "Jhonen Vasquez",
-      "license_url": "",
-      "description": "Invader Zim Volume 3 DVD Horrible Holyday Cheer",
-      "subjects": [
-        "Invader Zim",
-        "DVD",
-        "Nickelodeon",
-        "Cartoon"
-      ],
-      "item_url": "https://archive.org/details/invaderzimvol3",
-      "thumbnail_url": "https://archive.org/services/img/invaderzimvol3",
       "review_status": "needs-review"
     },
     {
@@ -20025,6 +20126,26 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "digimon-adventure-02-espanol-latino-etc-tv-rip-2017",
+      "title": "Digimon Adventure 02 Español Latino (ETC TV Rip)",
+      "year": "2017",
+      "creator": "Digicore Argentina",
+      "license_url": "",
+      "description": "Digimon Digital Monster 02, La historia continua 3 años después, los antiguos niños elegidos son adolescentes y han tomado un camino diferente, está vez el nuevo grupo cuenta con dos de los elegidos originales T.K. Takaishi y Kari Kamiya, los nuevos niños elegidos deberán pelear junto con sus Digimons contra el nuevo peligro El Emperador de los Digimon el cual intentara dominar el Digimundo, usando los aros malignos. Saga de Emperador de los Digimon Capitulo 01 -El digi-egg del valor Capitulo 02",
+      "subjects": [
+        "Digimon",
+        "Digimon 2",
+        "Digimon Adventure",
+        "Digimon Adventure 02",
+        "Anime",
+        "Toei Animation",
+        "ETC TV"
+      ],
+      "item_url": "https://archive.org/details/digimon-adventure-02-espanol-latino-etc-tv-rip-2017",
+      "thumbnail_url": "https://archive.org/services/img/digimon-adventure-02-espanol-latino-etc-tv-rip-2017",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "CaptainPlanetAndThePlaneteersS01E01AHeroForEarth",
       "title": "Captain Planet And The Planeteers S 01 E 01 A Hero For Earth",
       "year": "2018",
@@ -20154,21 +20275,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "geronimo-stilton-full-cartoon-series",
-      "title": "Geronimo Stilton - Full Series",
-      "year": "",
-      "creator": "Elisabetta Dami",
-      "license_url": "",
-      "description": "With the help of brainy and adventurous sidekicks, New Mouse City's favorite journalist investigates mysteries that take him around the world.",
-      "subjects": [
-        "cartoon",
-        "Geronimo Stilton"
-      ],
-      "item_url": "https://archive.org/details/geronimo-stilton-full-cartoon-series",
-      "thumbnail_url": "https://archive.org/services/img/geronimo-stilton-full-cartoon-series",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "DaxNormanGIFshare",
       "title": "DaxNormanGIFshare",
       "year": "2016",
@@ -20192,26 +20298,6 @@
       ],
       "item_url": "https://archive.org/details/DaxNormanGIFshare",
       "thumbnail_url": "https://archive.org/services/img/DaxNormanGIFshare",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "digimon-adventure-02-espanol-latino-etc-tv-rip-2017",
-      "title": "Digimon Adventure 02 Español Latino (ETC TV Rip)",
-      "year": "2017",
-      "creator": "Digicore Argentina",
-      "license_url": "",
-      "description": "Digimon Digital Monster 02, La historia continua 3 años después, los antiguos niños elegidos son adolescentes y han tomado un camino diferente, está vez el nuevo grupo cuenta con dos de los elegidos originales T.K. Takaishi y Kari Kamiya, los nuevos niños elegidos deberán pelear junto con sus Digimons contra el nuevo peligro El Emperador de los Digimon el cual intentara dominar el Digimundo, usando los aros malignos. Saga de Emperador de los Digimon Capitulo 01 -El digi-egg del valor Capitulo 02",
-      "subjects": [
-        "Digimon",
-        "Digimon 2",
-        "Digimon Adventure",
-        "Digimon Adventure 02",
-        "Anime",
-        "Toei Animation",
-        "ETC TV"
-      ],
-      "item_url": "https://archive.org/details/digimon-adventure-02-espanol-latino-etc-tv-rip-2017",
-      "thumbnail_url": "https://archive.org/services/img/digimon-adventure-02-espanol-latino-etc-tv-rip-2017",
       "review_status": "needs-review"
     },
     {
@@ -20286,27 +20372,6 @@
       ],
       "item_url": "https://archive.org/details/magical-doremi-deutsch",
       "thumbnail_url": "https://archive.org/services/img/magical-doremi-deutsch",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "cybersix-dubs",
-      "title": "Cybersix Dubs (Eng, Fr, Jp, Pl, Esp)",
-      "year": "1999",
-      "creator": "TMS",
-      "license_url": "",
-      "description": "Found this in a mega link I stumbled across. Couldn't find a lot of these anywhere else to my knowledge. https://mega.nz/folder/ZoBnwbRR#JzGU-MNDWjiAgAXPFNsCYA",
-      "subjects": [
-        "cybersix",
-        "carlos megila",
-        "anime",
-        "cartoon",
-        "dub",
-        "rare",
-        "tms",
-        "teletoon"
-      ],
-      "item_url": "https://archive.org/details/cybersix-dubs",
-      "thumbnail_url": "https://archive.org/services/img/cybersix-dubs",
       "review_status": "needs-review"
     },
     {
@@ -20475,6 +20540,25 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "episode-1_20230721",
+      "title": "Marvel Disk Wars: The Avengers (English Dub)",
+      "year": "2015",
+      "creator": "Toei Animation and The Walt Disney Company Japan",
+      "license_url": "",
+      "description": "Marvel Disk Wars: The Avengers is a superhero anime television series produced by Toei Animation and The Walt Disney Company Japan , based on the Marvel Comics universe. The series began airing in Japan from April 2, 2014, on TX Network stations. The series was aimed at boys 6–12 and tied in with merchandising produced by Bandai . Marvel Disk Wars: The Avengers , produced by Toei Animation , began airing on TV Tokyo from April 2, 2014. The series is helmed by series director Toshiaki Komura, a v",
+      "subjects": [
+        "Toei Animation",
+        "The Walt Disney Company Japan",
+        "Marvel Comics",
+        "Disney XD Asia",
+        "Disney Channel Philippines",
+        "Marvel HQ"
+      ],
+      "item_url": "https://archive.org/details/episode-1_20230721",
+      "thumbnail_url": "https://archive.org/services/img/episode-1_20230721",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "sakusei-byoutou-the-animation",
       "title": "Sakusei Byoutou The Animation",
       "year": "",
@@ -20556,25 +20640,6 @@
       ],
       "item_url": "https://archive.org/details/YouDontKnowWhatYoureDoinCartoon",
       "thumbnail_url": "https://archive.org/services/img/YouDontKnowWhatYoureDoinCartoon",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "episode-1_20230721",
-      "title": "Marvel Disk Wars: The Avengers (English Dub)",
-      "year": "2015",
-      "creator": "Toei Animation and The Walt Disney Company Japan",
-      "license_url": "",
-      "description": "Marvel Disk Wars: The Avengers is a superhero anime television series produced by Toei Animation and The Walt Disney Company Japan , based on the Marvel Comics universe. The series began airing in Japan from April 2, 2014, on TX Network stations. The series was aimed at boys 6–12 and tied in with merchandising produced by Bandai . Marvel Disk Wars: The Avengers , produced by Toei Animation , began airing on TV Tokyo from April 2, 2014. The series is helmed by series director Toshiaki Komura, a v",
-      "subjects": [
-        "Toei Animation",
-        "The Walt Disney Company Japan",
-        "Marvel Comics",
-        "Disney XD Asia",
-        "Disney Channel Philippines",
-        "Marvel HQ"
-      ],
-      "item_url": "https://archive.org/details/episode-1_20230721",
-      "thumbnail_url": "https://archive.org/services/img/episode-1_20230721",
       "review_status": "needs-review"
     },
     {
@@ -21026,6 +21091,38 @@
       "review_status": "needs-review"
     },
     {
+      "identifier": "disneycartoons-publicdomain",
+      "title": "All public domain Walt Disney Studios cartoons",
+      "year": "1928",
+      "creator": "Walt Disney Studios",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "description": "This is a complete collection of all cartoon shorts made by Walt Disney Studios after 1928 which have fallen in the public domain, meaning that they are free to use and distribute. Many of the shorts which have fallen in the public domain were originally made for the governments of the United States and Canada to encourage viewers to support the war. These shorts include Education for Death (1943), which described the horrible conditions of Nazi Germany during World War II, and The Spirit of '43",
+      "subjects": [
+        "disney",
+        "walt disney",
+        "walt disney studios",
+        "mickey mouse",
+        "donald duck",
+        "pluto",
+        "minnie mouse",
+        "goofy",
+        "silly symphonies",
+        "seven dwarves",
+        "seven dwarfs",
+        "three little pigs",
+        "world war 2",
+        "world war ii",
+        "wwii",
+        "propaganda",
+        "cartoons",
+        "animation",
+        "public domain"
+      ],
+      "item_url": "https://archive.org/details/disneycartoons-publicdomain",
+      "thumbnail_url": "https://archive.org/services/img/disneycartoons-publicdomain",
+      "review_status": "needs-review"
+    },
+    {
       "identifier": "vuk_20191118",
       "title": "Vuk - The Little Fox (Hungarian - 1981)",
       "year": "1981",
@@ -21280,38 +21377,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "disneycartoons-publicdomain",
-      "title": "All public domain Walt Disney Studios cartoons",
-      "year": "1928",
-      "creator": "Walt Disney Studios",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "description": "This is a complete collection of all cartoon shorts made by Walt Disney Studios after 1928 which have fallen in the public domain, meaning that they are free to use and distribute. Many of the shorts which have fallen in the public domain were originally made for the governments of the United States and Canada to encourage viewers to support the war. These shorts include Education for Death (1943), which described the horrible conditions of Nazi Germany during World War II, and The Spirit of '43",
-      "subjects": [
-        "disney",
-        "walt disney",
-        "walt disney studios",
-        "mickey mouse",
-        "donald duck",
-        "pluto",
-        "minnie mouse",
-        "goofy",
-        "silly symphonies",
-        "seven dwarves",
-        "seven dwarfs",
-        "three little pigs",
-        "world war 2",
-        "world war ii",
-        "wwii",
-        "propaganda",
-        "cartoons",
-        "animation",
-        "public domain"
-      ],
-      "item_url": "https://archive.org/details/disneycartoons-publicdomain",
-      "thumbnail_url": "https://archive.org/services/img/disneycartoons-publicdomain",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "shrek-2-2004-full-screen_202406",
       "title": "Shrek 2 ( 2004) ( Full Screen)",
       "year": "2004",
@@ -21377,101 +21442,21 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "roosterteeth-44077",
-      "title": "Season 3",
-      "year": "2021",
-      "creator": "Red vs. Blue",
-      "license_url": "",
-      "description": "The universe is in chaos, and the final hope for humanity is two-thousand years in the past with a fast-talking computer that loves knock-knock jokes. What could possibly go wrong?",
-      "subjects": [
-        "Animation",
-        "Our Favorites",
-        "Rooster Teeth",
-        "Public",
-        "Red vs. Blue",
-        "Red vs. Blue Complete"
-      ],
-      "item_url": "https://archive.org/details/roosterteeth-44077",
-      "thumbnail_url": "https://archive.org/services/img/roosterteeth-44077",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "ryuzunime.my.id-mesudachi-the-animation-02-480-mhd_202302",
-      "title": "Ryuzunime.my.id Mesudachi The Animation 02 [ 480 MHD]",
+      "identifier": "kid-vs-kat-the-complete-series",
+      "title": "Kid vs. Kat: The Complete Series",
       "year": "",
-      "creator": "",
+      "creator": "Rob Boutilier",
       "license_url": "",
-      "description": "anime",
-      "subjects": "anime",
-      "item_url": "https://archive.org/details/ryuzunime.my.id-mesudachi-the-animation-02-480-mhd_202302",
-      "thumbnail_url": "https://archive.org/services/img/ryuzunime.my.id-mesudachi-the-animation-02-480-mhd_202302",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "bio-hunter-1995-vhs",
-      "title": "Bio Hunter 1995 [1997 VHS]",
-      "year": "1997",
-      "creator": "Urban Vision Entertainment",
-      "license_url": "",
-      "description": "1997 English dub VHS of 'Bio Hunter'.",
+      "description": "When 10-year-old Coop’s spoiled little sister Millie brings home a mysterious stray cat his idyllic life is turned upside-down. It turns out that this is no cat at all, but rather a malevolent space alien who just happens to look like a cat.",
       "subjects": [
-        "vhs",
-        "90s",
-        "1997",
-        "1995",
-        "bio hunter",
-        "anime",
         "cartoon",
-        "animated",
-        "animation",
-        "adult",
-        "violent",
-        "horror",
-        "grey",
-        "archive"
+        "WildBrain",
+        "Jetix",
+        "Disney XD",
+        "YTV"
       ],
-      "item_url": "https://archive.org/details/bio-hunter-1995-vhs",
-      "thumbnail_url": "https://archive.org/services/img/bio-hunter-1995-vhs",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "Free_VJ_LOOPS_created_with_THRILL_SERIES_4",
-      "title": "3L vj loops series 4",
-      "year": "2008",
-      "creator": "artificialeyes.tv",
-      "license_url": "http://creativecommons.org/licenses/publicdomain/",
-      "description": "3L vj loops series 4 These 52 free vj loops were rendered in real time using the built-in DVR of the real-time 3d live performance software, 3L (pronounced 'thrill) by artificialeyes.tv All files are 320x240 25fps in the mjpegA codec...forget the mpegs and all other formats on this site, scroll down to the bottom of the page and grab all the quicktimes in the column on the left... they are the original uploaded format for more information regarding 3L, go to http://thrill.artificialeyes.tv more ",
-      "subjects": [
-        "vj",
-        "free vj loops",
-        "animation",
-        "visuals",
-        "thrill",
-        "3L"
-      ],
-      "item_url": "https://archive.org/details/Free_VJ_LOOPS_created_with_THRILL_SERIES_4",
-      "thumbnail_url": "https://archive.org/services/img/Free_VJ_LOOPS_created_with_THRILL_SERIES_4",
-      "review_status": "needs-review"
-    },
-    {
-      "identifier": "heathcliff-and-the-catillac-cats-1984-complete-series",
-      "title": "Heathcliff and the Catillac Cats (1984-1987) Complete TV Series",
-      "year": "1984",
-      "creator": "George Gately",
-      "license_url": "",
-      "description": "The complete series, in higher quality than the version that is already on this website. NOTE: To download, go for the files under 'MPEG4' in the menu to the right. The files ending in .ia.mp4 are auto-generated by the Internet Archive and are exact duplicates, there is no point in having both.",
-      "subjects": [
-        "heathcliff",
-        "George Gately",
-        "tv",
-        "television",
-        "animation",
-        "1980s",
-        "retro",
-        "vintage"
-      ],
-      "item_url": "https://archive.org/details/heathcliff-and-the-catillac-cats-1984-complete-series",
-      "thumbnail_url": "https://archive.org/services/img/heathcliff-and-the-catillac-cats-1984-complete-series",
+      "item_url": "https://archive.org/details/kid-vs-kat-the-complete-series",
+      "thumbnail_url": "https://archive.org/services/img/kid-vs-kat-the-complete-series",
       "review_status": "needs-review"
     }
   ]

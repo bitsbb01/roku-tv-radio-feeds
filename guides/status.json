@@ -1,15 +1,18 @@
 {
-  "updated_at_utc": "2026-12-25T15:04:20+00:00",
+  "updated_at_utc": "2026-12-26T14:24:56+00:00",
   "feeds": {
     "main": {
-      "error": "playlist contains no usable channel IDs or names",
+      "playlist_ids": 120,
+      "playlist_names": 268,
+      "guide_channels": 261,
+      "programmes": 15454,
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
     },
     "pluto": {
       "playlist_ids": 2718,
       "playlist_names": 1643,
       "guide_channels": 3171,
-      "programmes": 75621,
+      "programmes": 76214,
       "url": "https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz"
     },
     "tubi": {
@@ -26,7 +29,7 @@
       "playlist_ids": 445,
       "playlist_names": 445,
       "guide_channels": 445,
-      "programmes": 16575,
+      "programmes": 16893,
       "url": "https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz"
     },
     "airy": {
@@ -42,17 +45,17 @@
       "url": "https://raw.githubusercontent.com/doms9/iptv/default/M3U8/TV.xml"
     },
     "plex_live": {
-      "playlist_ids": 2881,
-      "playlist_names": 952,
-      "guide_channels": 2881,
-      "programmes": 97474,
+      "playlist_ids": 2877,
+      "playlist_names": 948,
+      "guide_channels": 2877,
+      "programmes": 99451,
       "url": "https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/all.xml.gz"
     },
     "roku": {
       "playlist_ids": 263,
       "playlist_names": 263,
       "guide_channels": 263,
-      "programmes": 17403,
+      "programmes": 17037,
       "url": "https://github.com/matthuisman/i.mjh.nz/raw/master/Roku/all.xml.gz"
     },
     "tcl": {
@@ -60,24 +63,24 @@
       "url": "https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/main/tcl_epg.xml"
     },
     "country_us": {
-      "playlist_ids": 1561,
-      "playlist_names": 1558,
+      "playlist_ids": 1562,
+      "playlist_names": 1559,
       "guide_channels": 21,
-      "programmes": 1380,
+      "programmes": 1370,
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
     },
     "country_ca": {
       "playlist_ids": 274,
       "playlist_names": 274,
       "guide_channels": 28,
-      "programmes": 2027,
+      "programmes": 1979,
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
     },
     "country_uk": {
-      "playlist_ids": 262,
-      "playlist_names": 262,
+      "playlist_ids": 263,
+      "playlist_names": 263,
       "guide_channels": 12,
-      "programmes": 2128,
+      "programmes": 2156,
       "url": "https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
     }
   }

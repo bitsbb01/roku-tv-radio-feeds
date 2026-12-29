@@ -17773,23 +17773,6 @@
       "review_status": "needs-review"
     },
     {
-      "identifier": "full-vhs-teenage-mutant-ninja-turtles-super-rocksteady-and-mighty-bebop-family-h",
-      "title": "FULL VHS: Teenage Mutant Ninja Turtles - Super Rocksteady and Mighty Bebop [Family Home Entertainment] (1990 VHS)",
-      "year": "1990",
-      "creator": "Family Home Entertainment",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "description": "Distributor: Family Home Entertainment [International Video Entertainment] | Tape print date: 26th week of 1990",
-      "subjects": [
-        "vhs",
-        "full",
-        "tmnt",
-        "cartoon"
-      ],
-      "item_url": "https://archive.org/details/full-vhs-teenage-mutant-ninja-turtles-super-rocksteady-and-mighty-bebop-family-h",
-      "thumbnail_url": "https://archive.org/services/img/full-vhs-teenage-mutant-ninja-turtles-super-rocksteady-and-mighty-bebop-family-h",
-      "review_status": "needs-review"
-    },
-    {
       "identifier": "youtube-KyehfAz8GeA",
       "title": "LA PISCINE 1969 (Alain DELON, Romy SCHNEIDER, Maurice RONET, Jane BIRKIN)",
       "year": "2022",
@@ -21501,6 +21484,21 @@
       "subjects": "Animation Screening Room 2001",
       "item_url": "https://archive.org/details/RobbieWi2001",
       "thumbnail_url": "https://archive.org/services/img/RobbieWi2001",
+      "review_status": "needs-review"
+    },
+    {
+      "identifier": "tramp_tramp_tramp_1926",
+      "title": "Tramp, Tramp, Tramp",
+      "year": "1924",
+      "creator": "Max Fleischer",
+      "license_url": "http://creativecommons.org/licenses/publicdomain/",
+      "description": "Interesting animation by Max and Dave Fleischer in which the audience was to sing along with lyrics on the screen.",
+      "subjects": [
+        "animation",
+        "comedy"
+      ],
+      "item_url": "https://archive.org/details/tramp_tramp_tramp_1926",
+      "thumbnail_url": "https://archive.org/services/img/tramp_tramp_tramp_1926",
       "review_status": "needs-review"
     }
   ]
